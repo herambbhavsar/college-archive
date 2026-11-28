@@ -185,3 +185,41 @@ Reduced revision notes for Sustainable Design (DS3010, Dr. Amrita Bhattacharjee)
 [FIG:fig/sus_131_64.jpg|NID principles]
 [FIG:fig/sus_135_65.jpg|The NID wheel]
 [FIG:fig/sus_144_66.jpg|Product life map (Ecosmart)]
+
+# UNIT 8 — ABC-X QUICK INVENTORY (class notes)
+
+# 8.1 ABC-X Quick Inventory (Quick Scan ABC-X)
+- PURPOSE: a quick scan to IDENTIFY SUB-OPTIMAL or HAZARDOUS MATERIALS in a product.
+- Grades: A = optimal · B = safe · C = acceptable · X = not acceptable.
+
+| Material | Risk | Cyclability | ABC-X score | Requirement / improvement |
+| (each material) | grade A/B/C/X | grade A/B/C/X | the more severe of the two | what to change |
+
+## Step 1 — Risk
+- RISK = HAZARD × RATE OF EXPOSURE.
+- Hazard scale 0–3: 0 = safe → 3 = hazardous. Rate of exposure 1–4: 1 = unlikely → 4 = very likely.
+- Example: hazard 3 × exposure 2 → risk = 6.
+
+| Risk value | Grade | Meaning |
+| 0 | A | Optimal |
+| 1–2 | B | No moderate risk |
+| 3–5 | C | Some moderate risk |
+| 6–12 | X | Highly risky |
+
+## Step 2 — Cyclability
+
+| Grade | Meaning |
+| A | Ideal (rarely happens in practice) |
+| B | Recyclable |
+| C | Downcyclable |
+| X | Non-recyclable |
+
+## Step 3 — ABC-X score
+- ABC-X SCORE = the MORE SEVERE grade of Risk and Cyclability (X worse than C, C worse than B, B worse than A).
+
+| Material | Risk | Cyclability | ABC-X score | Requirement / improvement |
+| P | B | C | C | Find a better material |
+| Q | C | B | C | Find a better material |
+| R | X | B | X | Replace the material |
+
+! Exam: "Write short notes on Quick Scan ABC-X" appeared in a past paper (10 marks) — draw the table and show one worked example.

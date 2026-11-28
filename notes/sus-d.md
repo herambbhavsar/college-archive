@@ -736,6 +736,72 @@ NATURE INSPIRED DESIGN uses nature as a model, measure and mentor. Six principle
 [FIG:fig/d/sus_157.jpg|Lecture slide 159]
 [FIG:fig/d/sus_158.jpg|Lecture slide 160]
 
+# UNIT 8 — ABC-X QUICK INVENTORY (class notes)
+
+# 8.1 ABC-X Quick Inventory (Quick Scan ABC-X)
+
+The ABC-X Quick Inventory, also called the Quick Scan ABC-X, is a fast way to check every material used in a product. Its purpose is to **identify sub-optimal or hazardous materials** so that the designer knows which materials to improve or replace.
+
+Each material is given one of four grades:
+- **A — Optimal:** the best possible choice.
+- **B — Safe:** no real concern.
+- **C — Acceptable:** can be used, but a better material should be looked for.
+- **X — Not acceptable:** must be replaced.
+
+The inventory is written as a table with one row per material:
+
+| Material | Risk | Cyclability | ABC-X score | Requirement / improvement |
+| (each material in the product) | grade A/B/C/X | grade A/B/C/X | the more severe of the two grades | what should be changed |
+
+## Step 1 — Calculate the risk
+
+Risk depends on how hazardous the material is and how likely people are to be exposed to it. The two are multiplied:
+
+**Risk = Hazard × Rate of exposure**
+- **Hazard** is rated from 0 to 3, where 0 means safe and 3 means hazardous.
+- **Rate of exposure** is rated from 1 to 4, where 1 means unlikely and 4 means very likely.
+
+**Example:** a material with hazard 3 and rate of exposure 2 has a risk of 3 × 2 = 6, which falls in grade X.
+
+The risk value (0 to 12) is then converted into a grade:
+
+| Risk value | Grade | Meaning |
+| 0 | A | Optimal |
+| 1–2 | B | No moderate risk |
+| 3–5 | C | Some moderate risk |
+| 6–12 | X | Highly risky |
+
+## Step 2 — Find the cyclability
+
+Cyclability describes what can happen to the material at the end of the product's life:
+
+| Grade | Meaning |
+| A | Ideal — the material cycles perfectly (this rarely happens in practice) |
+| B | Recyclable |
+| C | Downcyclable — it can be recycled only into a lower-value material |
+| X | Non-recyclable |
+
+## Step 3 — Give the ABC-X score
+
+The final ABC-X score of a material is the **more severe** of its two grades, risk and cyclability. X is more severe than C, C more severe than B, and B more severe than A. The last column then records what should be done.
+
+**Worked example:**
+
+| Material | Risk | Cyclability | ABC-X score | Requirement / improvement |
+| P | B | C | C | Find a better material |
+| Q | C | B | C | Find a better material |
+| R | X | B | X | Replace the material |
+
+- Material P is safe (B) but only downcyclable (C), so its score is C.
+- Material Q has some moderate risk (C) although it is recyclable (B), so its score is C.
+- Material R is highly risky (X), so its score is X even though it is recyclable — it must be replaced.
+
+! Exam tip: "Write short notes on Quick Scan ABC-X" appeared in a past paper (10 marks). Draw the inventory table, explain the risk formula and the cyclability grades, and show one worked example.
+
+## Class notes (handwritten)
+[FIG:fig/d/sus_abcx_1.jpg|Class notes — ABC-X grades, risk = hazard × rate of exposure, cyclability grades]
+[FIG:fig/d/sus_abcx_2.jpg|Class notes — worked example: materials P, Q, R]
+
 # QUICK REVISION — one-line answers
 - Sustainable design: minimise environmental harm, cut carbon, increase health, biodiversity and social value over the whole lifecycle.
 - 1973 oil crisis → start of non-conventional energy thinking.
@@ -753,3 +819,4 @@ NATURE INSPIRED DESIGN uses nature as a model, measure and mentor. Six principle
 - Biological cycle (consumption, compost) vs technical cycle (service, disassembly, remanufacture).
 - NID principles: waste = food, solar income, resource efficient, locally attuned, adapt & evolve, integrate development with growth.
 - NID wheel: value, salecycle, concept, workings, recycling, health, foodweb, symbiosis.
+- ABC-X quick inventory: risk = hazard (0–3) × rate of exposure (1–4); risk grades A 0, B 1–2, C 3–5, X 6–12; cyclability A ideal, B recyclable, C downcyclable, X non-recyclable; final score = the more severe grade.
