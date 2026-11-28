@@ -154,7 +154,9 @@ These notes cover the complete Sustainable Design lecture deck (DS3010, Dr. Amri
 | 16 | Peace, Justice and Strong Institutions | Peaceful, inclusive societies, access to justice, accountable institutions |  |
 | 17 | Partnerships for the Goals | Strengthen global partnership for sustainable development |  |
 
-​The last column is the reader's link to design and is not an official part of the goal. (The 17 SDGs are general knowledge; they were not part of the lecture slides.)
+[FIG:fig/sus_sdg.jpg|The 17 UN Sustainable Development Goals (lecture slide)]
+
+​The lecture slide shows all 17 goals. The last column is a pointer to how each relates to design and is not an official part of the goal.
 
 **Example:** A naturally lit, cross-ventilated college studio with rooftop solar lowers the electricity bill, keeps students healthier and cuts carbon — sustainable design in action.
 

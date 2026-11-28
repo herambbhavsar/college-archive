@@ -39,6 +39,7 @@ Reduced revision notes for Sustainable Design (DS3010, Dr. Amrita Bhattacharjee)
 # 2.1 Definition, principles, strategies
 - SUSTAINABLE DESIGN: purposeful design of buildings/places/products that (1) minimise harmful environmental impact, (2) drastically reduce carbon emissions, (3) increase health, wellbeing, nature, biodiversity and social value — over their whole LIFECYCLE. Linked to the UN 17 SDGs (e.g., 7 clean energy, 11 cities, 12 responsible consumption, 13 climate action).
 - The 17 UN SUSTAINABLE DEVELOPMENT GOALS (SDGs, 2015–2030): 1. No Poverty · 2. Zero Hunger · 3. Good Health and Well-being · 4. Quality Education · 5. Gender Equality · 6. Clean Water and Sanitation · 7. Affordable and Clean Energy · 8. Decent Work and Economic Growth · 9. Industry, Innovation and Infrastructure · 10. Reduced Inequalities · 11. Sustainable Cities and Communities · 12. Responsible Consumption and Production · 13. Climate Action · 14. Life Below Water · 15. Life on Land · 16. Peace, Justice and Strong Institutions · 17. Partnerships for the Goals
+[FIG:fig/sus_sdg.jpg|The 17 UN Sustainable Development Goals (lecture slide)]
 | 6 principles | Example |
 | Optimise SITE potential | Orientation, sun, wind, existing trees |
 | Optimise ENERGY use | Daylight, LED (Light-Emitting Diode), rooftop solar |
