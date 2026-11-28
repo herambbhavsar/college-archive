@@ -133,7 +133,28 @@ These notes cover the complete Sustainable Design lecture deck (DS3010, Dr. Amri
 
 3. POSITIVELY INCREASE health, wellbeing, nature and biodiversity, and social value — throughout their LIFECYCLES.
 - WHY IS IT IMPORTANT? Because buildings and products consume most energy and materials over their life; designing them well reduces emissions, waste and costs, and improves people's health.
-- It is linked with the UN's 17 SUSTAINABLE DEVELOPMENT GOALS (SDGs) — e.g., SDG 7 affordable & clean energy, SDG 11 sustainable cities, SDG 12 responsible consumption & production, SDG 13 climate action.
+- It is linked with the UN's 17 SUSTAINABLE DEVELOPMENT GOALS (SDGs), adopted by all UN member states in 2015 as part of the 2030 Agenda for Sustainable Development. All 17 goals are listed below; the ones a designer touches most directly are 6, 7, 9, 11, 12, 13, 14 and 15.
+
+| SDG | Goal | What it aims for | Link to sustainable design |
+| 1 | No Poverty | End poverty in all its forms everywhere |  |
+| 2 | Zero Hunger | End hunger, achieve food security and improved nutrition, promote sustainable agriculture |  |
+| 3 | Good Health and Well-being | Ensure healthy lives and promote well-being for all at all ages | healthy buildings, non-toxic materials |
+| 4 | Quality Education | Inclusive and equitable quality education and lifelong learning for all |  |
+| 5 | Gender Equality | Achieve gender equality and empower all women and girls |  |
+| 6 | Clean Water and Sanitation | Availability and sustainable management of water and sanitation for all | water-saving fixtures, purifiers |
+| 7 | Affordable and Clean Energy | Access to affordable, reliable, sustainable and modern energy for all | solar, wind, energy-efficient products |
+| 8 | Decent Work and Economic Growth | Sustained, inclusive economic growth, full and productive employment and decent work |  |
+| 9 | Industry, Innovation and Infrastructure | Resilient infrastructure, inclusive and sustainable industrialisation, innovation | sustainable industrial design and innovation |
+| 10 | Reduced Inequalities | Reduce inequality within and among countries |  |
+| 11 | Sustainable Cities and Communities | Make cities inclusive, safe, resilient and sustainable | green buildings, public spaces, transport |
+| 12 | Responsible Consumption and Production | Ensure sustainable consumption and production patterns | cradle to cradle, eco-design, less waste |
+| 13 | Climate Action | Take urgent action to combat climate change and its impacts | low-carbon design, reduced emissions |
+| 14 | Life Below Water | Conserve and sustainably use the oceans, seas and marine resources | less plastic, ocean-safe materials |
+| 15 | Life on Land | Protect ecosystems and forests, combat desertification, halt land degradation and biodiversity loss | renewable materials, no deforestation |
+| 16 | Peace, Justice and Strong Institutions | Peaceful, inclusive societies, access to justice, accountable institutions |  |
+| 17 | Partnerships for the Goals | Strengthen global partnership for sustainable development |  |
+
+​The last column is the reader's link to design and is not an official part of the goal. (The 17 SDGs are general knowledge; they were not part of the lecture slides.)
 
 **Example:** A naturally lit, cross-ventilated college studio with rooftop solar lowers the electricity bill, keeps students healthier and cuts carbon — sustainable design in action.
 
