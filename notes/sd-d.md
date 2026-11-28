@@ -213,6 +213,7 @@ Personas · customer journey maps · service blueprints · stakeholder maps and 
 [FIG:fig/d/sd_006.jpg|Lecture slides — L1–L2 PDF, page 8]
 
 # 1.6 The service ECOSYSTEM and research areas
+- The potential of PUBLIC & GOVERNMENT services is still completely UNEXPLORED — a big open field for service designers.
 
 ## Services ecosystem
 - Every service operates within an ECOSYSTEM that must be considered for setting BOUNDARY CONDITIONS when it is conceptualised.

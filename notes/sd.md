@@ -60,6 +60,7 @@ Reduced revision notes for Service Design (3009, Prof. Pradeep Yammiyavar). All 
 
 [FIG:fig/sd_005_25.jpg|Service design ⊃ CX ⊃ UX ⊃ UI]
 # 1.6 Ecosystem, skills, research areas, ITIL, mini project
+- The potential of PUBLIC & GOVERNMENT services is still completely UNEXPLORED by designers.
 - Ecosystem sets BOUNDARY CONDITIONS; too many variables for a math model. Inputs (politics, economy, expectations, regulation, societal needs, technology) → PEOPLE at centre surrounded by policy, technology & data, partners, institutions & culture, funding, operations → outcomes (value, performance, equity, trust, impact), inside shifting context (political cycle, markets, social, tech, environment, global events).
 - Skill pyramid: high (education, knowledge services) → medium (business, health, trade, transport, public admin) → low (agriculture, manufacturing, HORECA (Hotels, Restaurants and Cafés)). Skills decide cost; ROI (Return on Investment) higher in skilled services; scalable in numbers, geography, economic strata. Map external variables (SWOT (Strengths, Weaknesses, Opportunities, Threats)).
 - Research areas (Waseda): function realisation, provider–receiver interaction, service value, provider & receiver activities, provider environment, organisation science, system management, environmental factors.
@@ -183,6 +184,7 @@ Reduced revision notes for Service Design (3009, Prof. Pradeep Yammiyavar). All 
 - Document flow (offices passing paper) → LOGICAL DFD (processes + stores) by iteration; designers must get this right (handshake with back end).
 - CONTEXT DIAGRAM = FIRST step: whole system as ONE process (process 0) + all external entities; draws the boundary. Mess management: students (rebates/payments ↔ bills), vendors (requisitions ↔ supplies, payments), mess secretary (rate, menu), chief warden (overdue bills), mess manager (daily items).
 - LEVELLING: expand process p into p.1…p.n (1 Billing → 1.1 daily rate, 1.2 student bills, 1.3 reconcile, 1.4 meals; 2 Stores; 3 Perishables). New external entity must be added at context level.
+- Designer's questions (vendor payment DFD): more than one vendor? two vendors with the same name? many orders/invoices for one vendor on same or different dates? → resolve in UI-UX.
 - KEY DFD RULES: no pure-decision process · no loops · no crossing lines · top-down from context · DATA CONSERVED (process transforms, never creates) · data read from a store must have been written · data can't trigger processes · DFD ≠ flowchart (no sequence/decisions) · no flow between two external entities · numbering p.1…p.n · flows in/out preserved when levelling · new stores may appear lower down · NO NEW EXTERNAL ENTITIES when levelling · ≤ 7 processes per level · every process ≥ 1 input & 1 output.
 - Small example: Vendor → invoice → "stores issuing approval" (check delivery) → approved bill → Accountant; updates inventory register. Questions: many vendors, same names, multiple invoices?
 - Analysis steps: requirements → study current system → physical document flow → derive logical system → current logical DFD → new system model (feasibility) → new logical DFD + rules + DATA DICTIONARY.

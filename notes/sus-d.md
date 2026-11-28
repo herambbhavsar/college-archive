@@ -715,12 +715,30 @@ NATURE INSPIRED DESIGN uses nature as a model, measure and mentor. Six principle
 | Segment | What the tools help you do | Example on the slides |
 | VALUE | Determine specifications on which the product can compete; identify value-adding sustainability CERTIFICATES; create business models for closed- or open-loop PRODUCT-SERVICE SYSTEMS | Comparison charts of e-bikes/scooters — top speed, acceleration, range, weight, power, price |
 | SALECYCLE | Create RECURRING revenues and customer benefits through extended product SERVICES; gear the same basic product to different customer segments and users | Circular-economy diagram; a child bike seat adapted for different users |
-| CONCEPT | Fit into the mesh of PEOPLE, PRODUCTS and PLACES the product meets during use (content inventory table: buying, transport, installation, typical use, end-of-use, changes over time); find the underlying FUNCTIONS of the product to prepare for AskNature (searching nature for strategies); create positive impacts on the context of use | Product life map: stock → distribute → sale → experienced use → discard, with CO2/NOx and resource use at each step |
+| CONCEPT | Fit into the mesh of PEOPLE, PRODUCTS and PLACES the product meets during use (CONTEXT INVENTORY TABLE: buying, transport, installation, typical use, end-of-use, changes over time); find the underlying FUNCTIONS of the product to prepare for AskNature (searching nature for strategies); create positive impacts on the context of use | Product life map: stock → distribute → sale → experienced use → discard, with CO2/NOx and resource use at each step |
 | WORKINGS | Explore specific strategies in nature for fulfilling the product's functions; discover the underlying working principles; use smart construction strategies from nature (useful for LIGHTWEIGHT design) | (A) hygroscopic surfaces collect water from moist air (desert beetle); (B) a capillary network transports water, absorbs heat and releases it by evaporation (thorny lizard); (C) heat released at specialised hot spots (elephant) |
 | RECYCLING | Map LOCALLY AVAILABLE materials to find recycled resources; outline the activities needed to CLOSE material loops; ensure products can be optimally DISASSEMBLED for upgrading, repair, reuse and recycling | Herman Miller chair laid out in its many separable parts (design for disassembly) |
 | HEALTH | Find where to improve the product system's efficiency for the largest ECO-EFFICIENCY gain; identify sub-optimal materials and prioritise replacements; find EVIDENCE of the product's positive impact | DESSO AirMaster carpet — lab test shows it traps fine dust (PM10) far better than a hard floor or standard carpet → healthier indoor air |
 | FOODWEB | Find, list, select and estimate the size of OPPORTUNITIES in the product's direct surroundings; find the structure and main actors of the ECOLOGY around the product system | Food-web diagram (gull, fish, crabs, birds, plants, decomposers) used as a model for business ecosystems |
 | SYMBIOSIS | Identify and involve the right people to develop an INDUSTRIAL SYMBIOSIS (one company's waste/by-product is another's resource) | BLOCK concrete safety barrier being crash-tested |
+
+## The Context Inventory Table (a CONCEPT-segment tool) — PYQ favourite
+- PURPOSE: to fit the product into the mesh of PEOPLE, PRODUCTS and PLACES it will meet during its whole life, so the designer sees where it fits well and where it clashes.
+- HOW: rows are the LIFE STAGES of the product; columns are the three kinds of CONTEXT. In each cell, collect pictures/notes of who and what the product meets, then mark each with a GREEN dot (good fit, opportunity) or a RED dot (problem, conflict to design out).
+
+| Life stage | PEOPLE it meets | PRODUCTS it meets | PLACES it meets |
+| Buying / getting the product | Sales staff and buyers at the counter | Other accessories sold with it (helmet, basket, pump) | Shop and store shelves |
+| Transport to the place of use | The user riding or walking home | Carry bag, the bicycle itself | Backpack, jacket pocket |
+| Installation / first use | Different users fitting it | Tools needed — scissors, screwdriver; bell | Repair workshop, home |
+| Typical use | Cyclists riding at night | Batteries, handlebar mount | Dark streets and roads |
+| Approach of end of use / discarding | The user deciding to throw it away | Bin, dustpan, battery collection box | Bicycle parking, waste point |
+| Changes over time | User's lifestyle changes (e.g., takes up running) | New gadgets (phone, camera, appliances) take over its role | Seasons, city and surroundings change |
+
+- Example on the slide: a BICYCLE ACCESSORY — the table shows red flags such as disposable batteries and a plastic carry bag, and green opportunities such as fitting existing handlebars and bike-parking places.
+
+[FIG:fig/sus_143_cit.jpg|Context inventory table from the lecture (bicycle accessory) — green dot = positive fit, red dot = problem]
+
+| ✎ Exam tip: Draw the 6 × 3 grid (6 life stages × People/Products/Places), fill one line per cell for any product, and mark red/green dots. |
 
 ## More NID examples
 

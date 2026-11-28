@@ -176,13 +176,24 @@ Reduced revision notes for Sustainable Design (DS3010, Dr. Amrita Bhattacharjee)
 | NID wheel segment | Tools / purpose | Example |
 | VALUE | Competitive specs, sustainability certificates, closed/open-loop product-service business models | E-bike/scooter spec comparison |
 | SALECYCLE | Recurring revenue via services; one product for many segments | Child bike seat; circular economy |
-| CONCEPT | Fit the mesh of people–products–places (content inventory); find functions for AskNature; positive context impact | Life map: stock → distribute → sale → use → discard |
+| CONCEPT | Fit the mesh of people–products–places (CONTEXT INVENTORY TABLE); find functions for AskNature; positive context impact | Life map: stock → distribute → sale → use → discard |
 | WORKINGS | Nature's strategies & principles; smart lightweight construction | Beetle (hygroscopic water capture), thorny lizard (capillary cooling), elephant (heat hot-spots) |
 | RECYCLING | Map local materials; close loops; DESIGN FOR DISASSEMBLY | Herman Miller chair parts |
 | HEALTH | Biggest eco-efficiency gains; replace sub-optimal materials; evidence of benefit | DESSO AirMaster carpet traps PM10 |
 | FOODWEB | Opportunities and actors in the surrounding ecology | Food-web diagram |
 | SYMBIOSIS | Right partners for INDUSTRIAL SYMBIOSIS (waste → resource) | BLOCK crash barrier |
 - More examples: Colorwave 650 printer (reusable cartridge carton), Philips nature-inspired relaxation space, FESTO Bionicopter (drone scares birds like a predator). Closing: "Civilization is always a race between learning and disaster" — H. G. Wells.
+
+## Context Inventory Table (CONCEPT tool)
+- A grid that maps every PEOPLE, PRODUCT and PLACE the product meets across its life; mark each cell GREEN (positive fit/opportunity) or RED (problem/conflict).
+| Stage ↓ / Context → | People | Products | Places |
+| Buying / getting the product | Sales staff, buyer | Accessories sold alongside | Shop, store shelf |
+| Transport to place of use | User carrying it | Bag, bicycle | Backpack, pocket |
+| Installation / first use | Who fits it | Tools (scissors, screwdriver) | Workshop, home |
+| Typical use | Riders, users | Batteries, handlebar | Street at night |
+| Approach of end of use / discarding | Who throws it away | Bin, dustpan | Bike parking, dump |
+| Changes over time | User's lifestyle | New gadgets replace it | Seasons, city changes |
+[FIG:fig/sus_143_cit.jpg|Context inventory table (bicycle accessory example) — green = good fit, red = problem]
 
 [FIG:fig/sus_131_64.jpg|NID principles]
 [FIG:fig/sus_135_65.jpg|The NID wheel]
