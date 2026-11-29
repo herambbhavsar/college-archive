@@ -94,8 +94,12 @@ Ergonomics means fitting the task, product or environment to the human, not forc
 - Motility: eyes move in many directions, together with the head, to scan a wide horizon.
 - KEY POINT: we still use this same "hunter-gatherer" visual system today.
 
-## Examples — 2. The mismatch today
+## Also from the reading — 2. The mismatch today
 **Example:** A student who studies on a laptop 10 hours a day uses eyes evolved for scanning a distant horizon in daylight — this mismatch causes eyestrain, dryness and headaches.
+
+## Also from the reading — 3. The Information Age — three big shifts in how we use our eyes
+| Period | What changed | Visual demand |
+- In the industrial age, a worker's success depended on how efficiently he used his eyes. Poor vision → lower performance and productivity + higher risk of accidents.
 
 ## Likely exam points
 
@@ -375,6 +379,9 @@ Both **far exceed what the brain can absorb**, so **much sensory input is filter
 
 ## ─── More from the course readings, with examples and figures ───
 
+## Also from the reading — 1. Information input and processing (p. 47)
+- The study of human information processing is called cognitive psychology / cognitive engineering / engineering psychology. Human factors helped this field grow by focusing on practical problems of perception and attention.
+
 ## 2. How the eye works (pp. 92–93) — why the eye matters for design
 - Cornea → aqueous humor → pupil (size set by the iris: about 8 mm in the dark, about 2 mm in bright light) → lens → vitreous humor → retina.
 - The lens changes shape: muscles contract → lens bulges for near objects; relax → lens flattens for far objects.
@@ -392,6 +399,9 @@ Both **far exceed what the brain can absorb**, so **much sensory input is filter
 
 **Example:** Older people hold a newspaper at arm's length because their near point has moved away — so medicine labels for the elderly need bigger text.
 
+## Also from the reading — 3. Displaying information (p. 51)
+- Reproduced stimuli — TV, radio, photographs, microscope, hearing aid (may be enlarged, filtered or enhanced).
+
 ## 6. Choosing the sense (modality) — Table 3-1 (p. 53)
 
 | Use AUDITORY (sound) when… | Use VISUAL when… |
@@ -408,6 +418,9 @@ Both **far exceed what the brain can absorb**, so **much sensory input is filter
 - Touch (tactual) is rarely used, except for blind people or when eyes and ears are overloaded.
 
 **Example:** Train announcement "Platform changed — train arriving now" = auditory (short, urgent). The full timetable = visual (long, complex, referred to later).
+
+## Also from the reading — 7. Compatibility (pp. 58–59)
+| Modality | Some stimulus–response sense combinations suit some tasks better | Verbal task → spoken input + spoken response; spatial task → visual input + manual response (Wickens et al., 1983) |
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_v05_p01_0.jpg|Principal features of the human eye — cornea, lens, iris, pupil, retina, fovea, optic nerve (HFED Fig. 4-1)]
@@ -685,12 +698,21 @@ Source: Sanders & McCormick, Human Factors in Engineering and Design, Ch. 4 “T
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — 4. Two classic studies
+## Also from the reading — 1. Basic visual capabilities behind comprehension (pp. 92–93, 99)
+- Target motion reduces acuity. Dynamic visual acuity = seeing detail while you or the target moves (reading roadside signs from a car). Acuity falls fast above about 60°/s.
+
+## Also from the reading — 4. Two classic studies
 [FIG:fig/d/ve_000.jpg|Mandatory-action symbols with % recognised (O) and recalled a week later (R) (HFED Fig. 4-16)]
 [FIG:fig/d/ve_001.jpg|Exit-sign designs with % error — filled figures and square backgrounds did better (HFED Fig. 4-17)]
 
-## Examples — 5. Perceptual principles of symbol design (Easterby)
+## Also from the reading — 5. Perceptual principles of symbol design (Easterby)
+| Closure | Closed shapes are perceived more easily than open/broken ones |
+- Standardization: one symbol must always mean the same thing — e.g., international road signs, US National Park Service symbols for picnic area, cycle trail, playground.
 **Examples:** the toilet man/woman pictogram, the Wi-Fi symbol, the "no smoking" circle-slash, the green running-man exit sign.
+
+## Also from the reading — 6. Codes
+- Referent = the thing being coded (a pipe, a type of road sign). Coding dimension = the visual feature used: colour, shape, letters, numbers, flash rate, angle, size.
+- Colour is best for searching tasks (Christ, 1975, 42 studies), but for identifying meaning, letters and numbers are better (e.g., "Grade A", "size 12").
 
 ## Likely exam points
 
@@ -791,8 +813,11 @@ Source: McCormick & Sanders, Human Factors in Engineering and Design, pp. 92–
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — 3. Width-to-height ratio
+## Also from the reading — 3. Width-to-height ratio
 [FIG:fig/d/ve_002.jpg|Stroke width-to-height ratios: black on white vs white on black (HFED Fig. 4-7)]
+
+## Also from the reading — 4. Styles of type (over 30,000 typefaces), four classes
+| Roman | Has serifs (small flourishes) | Most common, conventional body text |
 
 ## 5. Type size (pp. 105–106)
 - Point size: 1 pt = 1/72 inch (0.35 mm), but this is the height of the slug (includes ascenders and descenders). For actual capital letter height use 1 pt ≈ 1/100 inch (0.25 mm).
@@ -941,9 +966,16 @@ For other viewing distances D (in inches), multiply the table values by **D/28**
 
 ## ─── More from the course readings, with examples and figures ───
 
+## Also from the reading — 2. Case (p. 108)
+- Labels on control panels are often in capitals to maximise letter height in a small space. For SEARCH tasks (finding a label), the first letter matters most — a larger initial letter helps (Phillips, 1979).
+
 ## 3. Layout (pp. 108–109)
 - Interletter spacing: close-set (high-density) type was read faster than regular spacing in a brochure study (Moriarty & Scheiner, 1984) — more letters fall on the fovea per glance, fewer eye jumps (saccades).
 - Interline spacing: lines of text have a striped pattern that can cause visual discomfort, eyestrain and headaches (Wilkins & Nimmo-Smith, 1987); more space between lines improves clarity.
+
+## Also from the reading — 4. Reading ease (pp. 109–110)
+- Readability also depends on writing style, sentence construction and content.
+- Limitation: shuffling words randomly doesn't change the score but destroys understanding.
 
 ## 5. Colour (from the same chapter)
 - Colour coding is best for search and counting tasks; people can identify about 9 surface colours absolutely (more with training); for untrained users use only a few distinct colours.
@@ -1096,12 +1128,18 @@ McCormick, screen design: **layout complexity** = how far the arrangement follow
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — 2. Guidelines for characters and text layout
+## Also from the reading — 2. Guidelines for characters and text layout
 [FIG:fig/d/ve_003.jpg|ALL CAPITALS (a) vs lowercase (b) — lowercase gives each word a shape (Ergonomics for Beginners Fig. 3.2)]
+| Do not justify text by inserting blank spaces | Right-justifying by stretching spaces makes uneven gaps and hurts legibility → use LEFT-ALIGNED, ragged-right text. Proportional spacing (less space for i, more for m, w) is pleasant but not essential | Newspaper columns with "rivers" of white space are harder to read |
+| Avoid confusion between characters | Fewer points forming a character → more confusion. Risky pairs in codes/abbreviations: 0/O, 1/I/l, 5/S, 8/B, 2/Z | Ticket PNR codes avoid letters like O and I |
+| Don't keep switching polarity | Within one task avoid changing often between dark-on-light and light-on-dark; e.g., when typing from a paper draft use a white screen with black text (needs a high refresh rate to avoid flicker) | Dark-mode app + white printed notes = constant re-adaptation |
 [FIG:fig/d/ve_004.jpg|Plain characters without ornamentation are most legible (Fig. 3.3)]
 [FIG:fig/d/ve_005.jpg|Characters that are easily confused (Fig. 3.4)]
 [FIG:fig/d/ve_006.jpg|Character proportions: ascender, descender, x-height, line spacing, stroke width (Fig. 3.5)]
 [FIG:fig/d/ve_007.jpg|Choose a good contrast — 1 and 10 are most legible (Fig. 3.7)]
+
+## Also from the reading — 3. Hearing (p. 52)
+- Computer speech can now sound human; sometimes the user must know it is a machine because it changes how they react (telephone voice-response systems).
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_v08_p04_0.jpg|Longer lines need wider line spacing (Ergonomics for Beginners Fig. 3.6)]
@@ -1243,7 +1281,16 @@ Source: McCormick & Sanders, Human Factors in Engineering and Design, pp. 132�
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — 3. Qualitative reading with coded zones (pp. 146–147)
+## Also from the reading — 1. Know the user's information needs first (p. 133)
+- Situation awareness = perceiving elements, understanding their meaning and predicting their near-future state (air traffic controller predicting where planes will be in 5–15 min).
+- Failure to understand all information needs → incomplete display.
+
+## Also from the reading — 2. Quantitative displays (pp. 133–135)
+Heglin's 5 rules for analog displays:
+4. If the user controls it manually, let the control move the pointer, not the scale.
+
+## Also from the reading — 3. Qualitative reading with coded zones (pp. 146–147)
+- Panels of dials: align all "normal" positions at 9 o'clock (or 12 o'clock) → gestalt: the whole pattern is seen as one, so a deviating dial stands out at a glance. Extended lines between dials make it even clearer.
 **Example:** A car dashboard where all warning needles point the same way when normal; power-plant control panels.
 
 ## 5. Signal and warning lights (pp. 148, 152)
@@ -1262,6 +1309,10 @@ General: Compatibility (high pitch = up/high; wailing = emergency); Approximatio
 Presentation: avoid extremes (very loud startles); set intensity relative to ambient noise; use interrupted/variable rather than steady signals (prevents adaptation); don't overload the auditory channel (Three Mile Island nuclear accident had 60+ alarms at once).
 
 Installation: test the signals with representative users.
+
+## Also from the reading — 9. Applying this to a Railway Reservation Form (class discussion)
+- Group fields in the order the user thinks and acts (journey details → passenger details → contact → payment) — order of information = order of action (Topic 7).
+- Clear labels in sentence case, left-aligned, adequate size and contrast (Topic 8); avoid confusable characters in codes (PNR, train numbers: 0/O, 1/I).
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_v08_p05_0.jpg|Adapt the display to the objective: analog dial vs digital counter for reading, estimating, setting and controlling (Ergonomics for Beginners Fig. 3.9)]
@@ -1769,6 +1820,9 @@ Source: Handout — Steyvers & Johnson, “Making Road Safety Visible”.
 
 ## ─── More from the course readings, with examples and figures ───
 
+## Also from the reading — "Do they need to like it?"
+- Making drivers slightly uncomfortable (without reducing safety) works: narrowing the perceived lane with a rumble layer of ground rock (sound + vibration) reduced speed and cut accidents by 15–20%. In Haren town, residential streets lined with bricks remind drivers of the low-speed zone (attractive and effective).
+
 ## More figures from the reading
 [FIG:fig/d/ve_r_s14_p01_0.jpg|Slides used to compare speed-compliance messages: control, mourning cards, painted text + cross, roadside crosses (Fig. 1)]
 
@@ -1786,20 +1840,29 @@ Source: Handout — Steyvers & Johnson, “Making Road Safety Visible”.
 | ✎ Exam tip: Context (Dutch sustainable road safety, self-explaining roads) → symbols tested (crosses, mourning cards, text) → method → results table → acceptance problem → "pleasing ≠ safe" → rumble strips/bricks examples → bad on-ramp sign example. |
 
 # T15 Password Ergonomics: Designing Better Log-in Pages
-
 Source: Abbas Moallem, "Designing More Effective Log-In and Sign-In Pages" (Ergonomics in Design, Fall 2004).
+| ★ In one line: Log-in pages differ for no reason (labels, layout, buttons), which makes a simple daily task harder; the study finds what users expect and proposes ONE standard log-in page. |
 
-## Problem
+## Key terms in simple words
+| Term | Simple meaning |
+| Log-in / sign-in page | The page where you type your user ID and password to enter a website |
+| Consistency | Same words, same place, same look everywhere — so users don't have to relearn |
+| Label | The word next to a field or button, e.g. "Password" |
+| Comparative study | Looking at many existing designs side by side to see how they differ |
+| User preference survey | Asking users which option they would choose |
+| Mental model | The picture in the user's head of how something works — here, what a log-in page should look like |
+
+## 15.1 Problem
 - People log in to many sites daily (bank, broker, email) — maybe 10+ times a day — typing almost the same data (username + password). They often forget them and must recover/reset.
 - Each site has different security rules for usernames and passwords, and pages are INCONSISTENT in vocabulary, physical attributes and layout → harder task.
 
-## Method
+## 15.2 Method
 
 1. Comparative study of 30 commercial log-in pages.
 
 2. User questionnaire (4 questions): Group 1 = 50 technical consultants (English first language); Group 2 = 23 international conference participants (English not first language).
 
-## Comparative study findings
+## 15.3 Comparative study findings
 - Every page had: (1) page/section title, (2) username/ID field, (3) password field, (4) log-in button, (5) forgot password option, (6) forgot username option, (7) help option.
 - Titles: Log In variants 63%, Sign In variants 30%; "Login" alone 33%.
 - Password label: Password/PASSWORD on 87%; others used PIN or Passcode.
@@ -1807,7 +1870,7 @@ Source: Abbas Moallem, "Designing More Effective Log-In and Sign-In Pages" (Ergo
 - Username label: 8+ variations (User Name 30%, User ID 20%, email address, Log-in ID, etc.).
 - Physical attributes varied without reason: label ABOVE field 47% vs LEFT of field 53%; plain text 53% vs bold 48%; colon after label 43% vs none 47%.
 
-## User preferences
+## 15.4 User preferences
 
 | Question | Preference |
 | Page title | 74% chose Log In variants (51% "Login" as one word); only 16% Sign In |
@@ -1819,7 +1882,7 @@ Source: Abbas Moallem, "Designing More Effective Log-In and Sign-In Pages" (Ergo
 - User ID makes more sense than User Name because the ID may be a number or chosen name, not the person's real name.
 - Use the SAME word for the page title and the button.
 
-## Recommended standard log-in page (Table 3)
+## 15.5 Recommended standard log-in page (Table 3)
 
 | Object | Label |
 | Page title | Log-in |
@@ -1840,6 +1903,15 @@ Source: Abbas Moallem, "Designing More Effective Log-In and Sign-In Pages" (Ergo
 [FIG:fig/d/ve_r_m15_fig4.jpg|Password field label: users and websites both prefer "Password" (Fig. 4)]
 [FIG:fig/d/ve_r_m15_fig5.jpg|Push-button label: "Log In" preferred (Fig. 5)]
 [FIG:fig/d/ve_r_m15_fig6.jpg|A typical log-in page — User ID, Password, Login, forgot links, help (Fig. 6)]
+
+## Likely exam points
+- The problem: many sites, many usernames/passwords, inconsistent pages → forgetting, errors and resets.
+- Two-part method: comparative study of 30 log-in pages + questionnaire to 2 user groups (50 native and 23 non-native English speakers).
+- The 7 standard components of every log-in page.
+- Inconsistency numbers: Log In 63% vs Sign In 30% titles; Password 87%; 8 button labels; label above 47% vs left 53%.
+- User preferences: "Login" title 74%, User ID 42%, Password 95%; button choices mixed.
+- The recommended standard page (Table 3) — and the rule: same word for title and button.
+- Sketch the ideal log-in page with labels and links (forgot password, forgot user ID, help).
 
 | ✎ Exam tip: Problem → two-part method → 7 standard components → inconsistencies found (with %) → user preferences → final standard table → why consistency matters. Sketch the ideal log-in page. |
 
@@ -1943,8 +2015,20 @@ All the classic display principles, in paint: **colour/pattern/orientation codin
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — Process (a model for any design project)
+## Also from the reading — The problem: runway incursions
+- Taxiing to and from the gate is one of the most complex phases for pilots: many aircraft close together, fast radio communication, checklists, time-pressured navigation → heavy multitasking workload.
+
+## Also from the reading — Design goals
+1. Eye-height: work for all eye heights (small plane ~8 ft, big jet ~20 ft).
+2. Conspicuity: as salient as possible in all weather/visibility.
+9. Internally consistent (patterns, colours).
+
+## Also from the reading — Process (a model for any design project)
+- Two groups: (1) human factors team (MITRE + consultants) to generate and check usability; (2) FAA, airlines, pilots, air traffic controllers, airport operators, and PAINT CONTRACTORS (who know what is easy to paint) for practical checks.
 [FIG:fig/d/ve_011.jpg|Runway hold line: dashed side = runway, solid side = taxiway (Fig. 1)]
+
+## Also from the reading — Whole is greater than the sum of parts
+- Modified centreline alone: runway detected at 248 ft; painted signs alone: 236 ft; COMBINED: about 20 ft further than the best single cue. Two weak signals together crossed the detection threshold earlier than one strong signal (stopping-rule models; Townsend & Ashby). Pilots: "if unsure of one cue and I see another, together I'm confident".
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_m16_fig4.jpg|The modified runway hold line (Estes et al. Fig. 4)]
@@ -2077,16 +2161,17 @@ The classic **topological vs topographic** case: geographic truth given up for *
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — Beck's key insight
+## Also from the reading — Beck's key insight
 [FIG:fig/d/ve_012.jpg|Beck's diagrammatic map, 1933 — straight lines, fixed angles, expanded centre (Degani Fig. 2)]
 
-## Examples — 2. Integration
+## Also from the reading — 2. Integration
 [FIG:fig/d/ve_013.jpg|Four solutions to the 'Aldgate Triangle' complex, 1965 (Degani Fig. 4)]
 
-## Examples — 3. Configuration (the whole)
+## Also from the reading — 3. Configuration (the whole)
 [FIG:fig/d/ve_014.jpg|The underlying grid compared with Mondrian's painting (Degani Fig. 7)]
 
-## Examples — 5. Formal design principles (for any diagram)
+## Also from the reading — 5. Formal design principles (for any diagram)
+- Integration is the hardest to formalise (more artistic); possible tools: clustering stations by shared properties, graph theory, linear programming.
 **Example:** Delhi Metro and Mumbai Metro maps follow Beck's style — straight lines, 45° angles, colour-coded lines, interchange rings, expanded centre.
 
 ## More figures from the reading
@@ -2111,21 +2196,30 @@ The classic **topological vs topographic** case: geographic truth given up for *
 # UNIT E — SAFETY, WARNINGS AND ENFORCEMENT
 
 # T18 Poison to the Touch
-
 Source: John W. Senders, "Poison to the Touch" (Ergonomics in Design, Jan 1999) + response by Marilyn Sue Bogner.
+| ★ In one line: People often fail to SEE which drug they hold because they see what they expect; making danger TOUCHABLE (shaped bottles, spiked caps) adds a second sense that catches the error. |
 
-## The problem: medication accidents from failing to identify a drug
+## Key terms in simple words
+| Term | Simple meaning |
+| Medication error | Giving the wrong drug, dose or route to a patient |
+| Look-alike / sound-alike drugs | Different drugs whose names or packs look or sound almost the same, e.g. KCl and Lasix |
+| Tactile coding | Using shape or texture so you can FEEL the difference |
+| Parallel channel | A second sense (touch) working alongside sight, so if one fails the other still warns |
+| Expectation bias | We see what we expect to see, not what is really there |
+| Systems approach (Bogner) | Blame the system design, not the nurse — fix packs, labels and processes |
+
+## 18.1 The problem: medication accidents from failing to identify a drug
 - Example 1: Potassium chloride (KCl) injected instead of Lasix (furosemide) — usually followed by the patient's death. Both are often prescribed to the same patient: Lasix increases urine → potassium loss → KCl replaces it. KCl must be DILUTED in a saline drip bag and given slowly, never injected directly.
 - Example 2: Lidocaine in pre-loaded syringes came in 20% (to be diluted in a drip bag) and 2% (injected directly as a bolus for the heart). Confusion caused 100+ cardiac arrests/deaths (or permanent vegetative state) over 14 years. Withdrawn from the market in 1992 but NOT recalled — an old syringe still killed a patient in December 1995.
 - Why it happens: habit and expectation make people "see what they know they are going to see". Relying only on visual labels misses the chance to use INDEPENDENT, PARALLEL sensory channels.
 
-## The idea: make danger tangible
+## 18.2 The idea: make danger tangible
 - Use TOUCH (shape and texture) as an alternative channel. As long as the container is held, the warning is felt — NO attention is needed. "If it feels prickly, DO NOT INJECT IT."
 - Colour coding is also rarely used (some KCl containers have black caps, but not mandatory).
 - Objection 1: 10% of men are colour-blind → but colour could still cut errors by up to 90%.
 - Objection 2: not enough distinct shapes/colours → absolute identification is not needed; one rule ("prickly = don't inject") would save many lives.
 
-## History: the 1857 English Poisons Bill (well human-engineered)
+## 18.3 History: the 1857 English Poisons Bill (well human-engineered)
 
 Proposed: all poison medicines in QUADRANGULAR BLUE GLASS bottles, labelled in conspicuous capitals WHITE ON BLACK "POISON", with POISON also EMBOSSED in raised letters on all four sides.
 
@@ -2140,7 +2234,7 @@ Proposed: all poison medicines in QUADRANGULAR BLUE GLASS bottles, labelled in c
 - Inventors patented: SPINES on caps, protrusions on bottles, "puzzle caps" needing a sequence of turns, upside-down labels, luminous glass, sound alarms. (Fig. 1: the "porcupine strategy".)
 - If Parliament could do this 130+ years ago, the FDA can do it now.
 
-## Bogner's response — key points
+## 18.4 Bogner's response — key points
 - Today's homogeneous packaging assumes health workers never suffer stress, fatigue or preoccupation — clearly false.
 - Look-alike ampoules (labels differ only by drug name) and look-alike/sound-alike drug names (Hiprex vs Herplex; Nitrospan vs Nitrostat) cause errors, worse in handwriting.
 - Adverse drug events: leading cause of medical injury (19.4%) in hospitals; 6.5 per 100 admissions.
@@ -2152,17 +2246,36 @@ Proposed: all poison medicines in QUADRANGULAR BLUE GLASS bottles, labelled in c
 ## More figures from the reading
 [FIG:fig/d/ve_r_s18_p04_1.jpg|Handwriting makes drug names look even more alike (Teplitsky, 1992)]
 
+## Likely exam points
+- The problem: drugs identified by sight only; KCl/Lasix and lidocaine examples; deaths from look-alike vials.
+- Why vision fails: expectation bias, fatigue, hurry — "we see what we expect".
+- Make danger tangible: touch as a parallel, independent check.
+- The 1857 English Poisons Bill: quadrangular blue glass, white-on-black POISON, embossed on all 4 sides (seen AND felt).
+- Patented tactile poison bottles and caps (spines, puzzle caps).
+- Bogner's response: system not user; red or pre-filled syringes; colour-coded labels; involve users in design.
+- Sketch a ribbed/spiked poison bottle and explain each feature.
+
 | ✎ Exam tip: KCl/Lasix and lidocaine examples → "see what we expect" → touch as a parallel channel → 1857 bill's 4 human-factors features → patents (spines, puzzle caps) → Bogner: system not user, red syringes, colour-coded labels. Sketch a spiked poison bottle. |
 
 # T19 Warnings
-
 Source: Michael S. Wogalter, Joseph L. Seminara & Stuart O. Parsons, "Warnings and Labels: A Summary of Research" — a review of 150+ studies (Ergonomics in Design, Jan 1999), arranged in 24 alphabetical topics. Plus HFED principles (Topic 10).
+| ★ In one line: A warning only works if it is NOTICED, UNDERSTOOD, BELIEVED and ACTED ON — so its wording, colour, placement, symbols and the user's own beliefs all matter. |
 
-## Why this paper matters
+## Key terms in simple words
+| Term | Simple meaning |
+| Warning | A message that tells people about a hazard and how to avoid harm |
+| Signal word | The first word that shows how serious it is: DANGER > WARNING > CAUTION > NOTICE |
+| Conspicuity | How much the warning stands out from its surroundings |
+| Hazard perception | How dangerous the user THINKS the product is — low perceived risk → warning ignored |
+| Familiarity | The more often people use a product, the less they read its warnings |
+| Comprehension criteria (ISO/ANSI) | A symbol is acceptable only if enough people understand it in tests (e.g. ANSI 85%, ISO 67%) |
+| False alarm | A warning that goes off when there is no real danger — too many make people ignore real ones |
+
+## 19.1 Why this paper matters
 
 Warning guidelines no longer need to rest on expert opinion — they are backed by research. Studies sometimes disagree, but general conclusions can be drawn.
 
-## Key findings (alphabetical, as in the paper)
+## 19.2 Key findings (alphabetical, as in the paper)
 
 | Factor | What research says |
 | Age | Older people: smaller short-term memory → keep warnings brief and direct; difficulty linking symbols; need larger print (large-print medicine labels gave better knowledge). Warnings worked less on high-school than middle-school students |
@@ -2190,7 +2303,7 @@ Warning guidelines no longer need to rest on expert opinion — they are backed 
 | Symbols / pictorials | Help non-readers, children, other languages; attract attention; aid memory. Standards: ISO 7001 = 67% correct comprehension; ANSI Z535 = 85% correct and ≤5% "opposite meaning" errors. Many symbols fail. Use simple, bold, continuous figures (gestalt); test open-ended and in context. Circle-slash = prohibition (don't hide the picture); skull-and-crossbones raises perceived hazard; the safety alert symbol (! in a triangle) signals a warning but doesn't raise hazard. Older people understand symbols less |
 | Wording | Four elements: (1) SIGNAL WORD, (2) HAZARD, (3) CONSEQUENCES, (4) INSTRUCTIONS to avoid it. "GASOLINE – NO SMOKING" (hazard + instruction) rated better than either alone. It is easier to match existing knowledge than teach new |
 
-## Model warning (apply the 4 elements)
+## 19.3 Model warning (apply the 4 elements)
 
 | Element | Example |
 | Signal word | ⚠ DANGER |
@@ -2198,29 +2311,46 @@ Warning guidelines no longer need to rest on expert opinion — they are backed 
 | Consequence | Contact will cause severe burns or death |
 | Instruction | Keep out. Only authorised staff |
 
-## Future research needed
+## 19.4 Future research needed
 
 Real-world compliance studies; virtual reality to test risky situations; effects of alcohol, drugs, fatigue, stress and personality ("risk takers"); wider populations (children, elderly, non-native); long-term studies.
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_m19_table.jpg|Characteristics of the 25 truck wide-turn warning signs photographed]
 
+## Likely exam points
+- Define a warning and the 4 wording elements: signal word, hazard, consequence, instruction.
+- Signal-word hierarchy and colour (red = highest hazard, then orange/yellow).
+- Conspicuity and placement: near the hazard, in time and space; on-product warnings compete with other information.
+- Symbols/pictorials: help low-literacy users but must be tested; ANSI and ISO comprehension criteria.
+- Personal factors: familiarity, perceived hazard, cost of complying, "risk taker" belief.
+- False alarms reduce compliance; cross-cultural testing is advised.
+- Design a model warning label using all 4 elements.
+
 | ✎ Exam tip: Define warning + 4 wording elements + signal-word hierarchy → colour (red > orange/yellow) → conspicuity and placement → symbols with ISO/ANSI comprehension criteria → familiarity, hazard perception, false alarms → design an example warning label. |
 
 # T20 Road Safety and Visual Ergonomics: Truck "Wide Turn" Warning Signs
-
 Source: David M. Aurelio & Todd M. Newman, "Better Warning Signs Can Help Prevent Cars and Tractor-Trailer Trucks from Colliding" (Ergonomics in Design, April 1997). File name in the folder: "Graphic turn NEW.pdf".
+| ★ In one line: Trucks write "wide turn" signs in many confusing ways; judged against warning guidelines, most miss the consequence and a clear instruction, so an improved standard sign is proposed. |
 
-## Problem
+## Key terms in simple words
+| Term | Simple meaning |
+| Wide right turn | A long truck swings left before turning right, leaving a gap a car may squeeze into and get hit |
+| Squeeze accident | A car enters that gap and is crushed by the turning truck |
+| Warning guidelines | The 4 elements: signal word, hazard, consequence, instruction |
+| Heuristic evaluation | Experts check a design against known rules instead of testing with users |
+| Pictorial | A picture showing the hazard (top view or side view of the turning truck) |
+
+## 20.1 Problem
 - Trucks and cars differ in size, weight and acceleration. Driving behind and to the RIGHT of a tractor-trailer is dangerous: when the truck makes a WIDE RIGHT TURN it can hit a car that is too close.
 - Trucks carry rear signs like "Caution – Wide Turns", but these signs are VOLUNTARY and NOT REGULATED (NHTSA regulates only reflective, self-illuminated or hazardous-cargo signs) → huge variety.
 
-## Method
+## 20.2 Method
 - Photographed 25 signs on trucks parked at a truck stop on Interstate 95 near Boston over two weeks (safer than photographing while driving). Truck drivers were suspicious — they were assured no licence plates would be shown.
 - Grouped signs: text only, top view, side view, horizontal, vertical, showing an accident, showing a near-accident, miscellaneous.
 - Five human factors researchers judged them from professional knowledge (no guidelines in hand) and picked the best sign or the best elements.
 
-## How the 25 signs varied
+## 20.3 How the 25 signs varied
 
 | Characteristic | Variations |
 | Colours | Two or three colours; yellow, red, black, white, blue |
@@ -2234,13 +2364,13 @@ Source: David M. Aurelio & Todd M. Newman, "Better Warning Signs Can Help Preven
 - Sizes about 45 × 45 cm to 45 × 60 cm. All said "Wide Turns" or "Wide Right Turns".
 - Most interesting: a three-colour sign showing what a car driver sees through the windshield just before hitting the truck, with tilted lettering — yellow + white text on red.
 
-## Evaluation against warning guidelines
+## 20.4 Evaluation against warning guidelines
 - A warning should contain: signal word, hazard, consequences, instructions (Sanders & McCormick); ANSI Z535.2: signal word, text message, pictorial.
 - Most signs had only signal word + hazard ("Caution – Wide Turns"). NONE described the consequence (collision) in words, though some drew it.
 - Instructions were weak: "Please Give-Way" is vague; "Do Not Pass on Right Side" doesn't cover a car already beside the turning truck.
 - Pictorial can show either the CONSEQUENCE (e.g., "No Diving!" sign showing a head hitting the pool bottom) or the INSTRUCTION (mother watching a child for "Watch Children") — choose the level of "morbidity" to suit the hazard and audience.
 
-## Improved sign (Fig. 5)
+## 20.5 Improved sign (Fig. 5)
 [FIG:fig/d/ve_015.jpg|Preliminary improved wide-turn warning sign (Aurelio & Newman Fig. 5)]
 - Full text would be: "Caution – This vehicle makes wide right turns. You can become injured if you collide with the truck. Do not pass on right side. Please yield the right of way to the truck." — too long for a moving reader, so trimmed to: "CAUTION — Wide right turns. Yield the right of way to truck."
 - Signal word in its own field, centred at the top. Simplified perspective side-view sketch of a car colliding with the truck's right side, with a STARBURST at the collision point.
@@ -2251,6 +2381,13 @@ Source: David M. Aurelio & Todd M. Newman, "Better Warning Signs Can Help Preven
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_m19_signs.jpg|Wide-turn signs in use: text only, top view, perspective side view, three-colour side view (Figs. 1–4)]
+
+## Likely exam points
+- The problem: right-turn squeeze accidents and no regulation for these signs.
+- Method: 25 truck signs photographed, evaluated by experts against warning guidelines.
+- How the signs varied: text-only vs pictorial, top vs side view, colours, wording.
+- What was missing: consequence (you can be crushed) and a clear instruction (do not pass on the right).
+- The improved sign (Fig. 5) — describe and sketch it with all 4 warning elements.
 
 | ✎ Exam tip: Problem (wide right turn) → no regulation → method (25 photos, 5 experts) → variation table → missing consequence & weak instructions → warning elements → improved sign description + sketch. |
 
@@ -2368,6 +2505,9 @@ Fryklund was both the human-factors professional **and** the executive in charge
 
 ## ─── More from the course readings, with examples and figures ───
 
+## Also from the reading — The problem (Chicago, 1980s)
+- People ignored parking rules; records were chaotic; no credible enforcement → cars in loading zones, delivery trucks double-parked, traffic jams, pollution trouble with the EPA.
+
 ## Results
 - Went live on time and within budget. In one year: same-year payment rate 10% → 65%; annual revenue $65 million; cost to taxpayers down about $5 million.
 - Finalist (25 of 1,900) for the Harvard/Ford Foundation Innovations award; Computerworld/Smithsonian award; praised in Fortune and the Chicago Tribune.
@@ -2377,8 +2517,12 @@ Fryklund was both the human-factors professional **and** the executive in charge
 - Flow diagrams (information paths) and Venn diagrams (what must coincide in time/place) helped them think from scratch, not just make the old system faster.
 - Insight: adjudication needs matching INFORMATION, not people and paper → tickets scanned, images stored on optical disk; hearing officer sees ticket image, plate history and meter-repair database in separate windows and keys "liable/not liable" (5 legal reasons) → decision letter generated in plain English. Mail-in cases queued as electronic folders; any free officer takes the oldest. This made neighbourhood centres cost-effective.
 
-## Examples — 3. Design decisions from real use
+## Also from the reading — 3. Design decisions from real use
+- Officers said most tickets are for a few offences → database showed 9 violations = about 80% of tickets → CHECK-OFF BOXES.
 [FIG:fig/d/ve_016.jpg|The redesigned Chicago violation notice (parking ticket), 1990]
+
+## Also from the reading — Lessons for designers
+- Simultaneous engineering: involve every stage of the product life cycle (make, ship, use, repair) at the start → avoid expensive redesign.
 
 ## Likely exam points
 
@@ -2395,20 +2539,29 @@ Fryklund was both the human-factors professional **and** the executive in charge
 # UNIT F — ILLUSION, ELECTIONS AND WAYFINDING
 
 # T22 Jugglery with Colour (Illusion, Magic and Tricky Design)
-
 Source: Linda C. Williams, "Using Magic to Throw Light on Tricky Healthcare Systems: Patient Safety Problem Solving" (Human Factors & Ergonomics in Manufacturing, 2012). File: "Ergonomics and Illusion-1.pdf". ("Jugglery" = trickery/magic; the paper shows how colour, packaging and display "tricks" fool the eye.)
+| ★ In one line: Magicians fool us by controlling attention and expectation; bad healthcare designs do the same by accident (look-alike packs, hidden zero values), so designers must remove the "tricks" users fall for. |
 
-## Core idea
+## Key terms in simple words
+| Term | Simple meaning |
+| Jugglery / illusion | Something that makes us see or believe what is not true |
+| Misdirection | Pulling attention to one place so a change elsewhere goes unnoticed |
+| Inattentional blindness | Not seeing something obvious because attention is busy elsewhere (the "invisible gorilla" study) |
+| Change blindness | Missing a change in a scene when it happens during a distraction |
+| Tall Man lettering | Writing the differing part of look-alike drug names in capitals, e.g. hydrOXYzine vs hydrALAzine |
+| Usability heuristics (Nielsen) | Simple rules for good interfaces: visibility of status, match the real world, prevent errors, etc. |
+
+## 22.1 Core idea
 - "The essence of magic is fundamental deception" (Blackstone). On stage, illusion is fun because we KNOW we are being deceived.
 - In healthcare, illusions are INADVERTENT — unintended "magic" hidden in devices, software, packaging and buildings. Designers (engineers, programmers, architects) don't see it, yet the CLINICIAN is blamed when the illusion harms a patient.
 - Magicians exploit the same limits of attention, awareness, trust and perception that human factors (HFE) studies. Good design uses these principles to DIRECT correct use; magic uses them to MISDIRECT.
 - Culture problem: healthcare admires experts who master tricky devices, so trickiness is accepted. Without HFE, each clinician must become an expert on every device — a lonely, stressful, often impossible vigilance.
 
-## Good design is the opposite of trickery (Nielsen, Gosbee)
+## 22.2 Good design is the opposite of trickery (Nielsen, Gosbee)
 
 Simple, natural dialogue; minimise memory load (recognition, not recall); user control and freedom; flexibility and efficiency; FEEDBACK; help recognise, diagnose and recover from errors; affordances that guide correct use; progressive detail; readable labels and warnings; DON'T LIE TO THE USER.
 
-## The tricks and their healthcare versions
+## 22.3 The tricks and their healthcare versions
 
 | Magic trick | How it fools us | Healthcare illusion | Lesson |   |
 | Card trick (pick a card — it "disappears") | Five different cards are shown afterwards; we don't keep the whole set in mind | (a) Chest drains: similar devices, colours and names but different use — one needs water, another doesn't; long, confusing instructions. (b) Lab report: a 7-month-old baby's report left out neutrophils because the value was 0% → doctor assumed normal; baby was defenceless against infection | Show ALL values, even zero (hospital changed report format). Humans are "pattern-mad supposing machines" — the mind fills gaps with what it expects |   |
@@ -2420,7 +2573,7 @@ Simple, natural dialogue; minimise memory load (recognition, not recall); user c
 | "Things that fit belong together" | Luer connectors | Breathing, feeding and IV tubes can be misconnected; "universal" adapters make all misconnections possible | Unlike phone chargers, medical connectors should be UNIQUE for each purpose |   |
 | Inattentional blindness ("born blind") | Not seeing what is plainly there | Clinicians must monitor patients, read many sources, act and talk at once, tired and hungry — constant vigilance is impossible (like offside calls in football) | Integrated displays showing trends would free clinicians to think |   |
 
-## Conclusion
+## 22.4 Conclusion
 - Learning simple magic tricks is an educational way to show health workers their own perceptual limits and the value of HFE tools (usability testing, heuristic evaluation, observation).
 - If a device is "tricky", it is a hazard; the complexity of the fix justifies hiring HFE experts.
 
@@ -2432,6 +2585,14 @@ Link to colour: colour and packaging similarity (white–blue boxes), colour cod
 [FIG:fig/d/ve_r_v22_p05_2.jpg|Look-alike drug names: different products that seem alike (Cerebyx, Celebrex, Celexa)]
 [FIG:fig/d/ve_r_v22_p06_0.jpg|Ventilator "Standby" screen missing the instruction to move past the pre-use check (Fig. 10)]
 [FIG:fig/d/ve_r_v22_p06_2.jpg|Visual perception locates the penny in one place, but it is actually somewhere else]
+
+## Likely exam points
+- Define illusion/jugglery and how magicians use attention and expectation.
+- Key idea: designers create unintended "magic" and then users get blamed for errors.
+- Good design is the opposite of trickery — Nielsen's heuristics, Gosbee's view.
+- The tricks and their healthcare versions: look-alike white-and-blue packaging, look-alike drug names, ventilator standby screen, misleading zero values.
+- Fixes: tall man lettering, distinct packaging, clear status screens, testing with real users.
+- Draw one illusion example and its healthcare equivalent.
 
 | ✎ Exam tip: Define illusion/"jugglery" in design → designers create unintended magic, users get blamed → good-design heuristics → table of 5–6 tricks with healthcare examples and fixes (esp. white-blue packaging, tall man lettering, zero values) → conclusion. |
 
@@ -2510,12 +2671,14 @@ From a **winning 2014 “Voting Systems of Tomorrow” competition entry**: desi
 
 ## ─── More from the course readings, with examples and figures ───
 
-## Examples — Problems
+## Also from the reading — Problems
+- 2000 presidential election: the confusing BUTTERFLY BALLOT in Florida (candidate names on both sides, punch holes in the middle) caused about 50,000 votes to be discarded; machines didn't tell voters their vote was invalid.
 [FIG:fig/d/ve_017.jpg|The 2000 Florida 'butterfly ballot' — about 50,000 votes discarded (Gable et al. Fig. 1)]
 
-## Examples — B. Ballot design
-**Example (India):** EVM ballot unit shows candidate name + party SYMBOL + photo (helps non-readers), a beep confirms the vote, and VVPAT shows a paper slip for 7 seconds = feedback + receipt; the NOTA button is at the end.
+## Also from the reading — B. Ballot design
 [FIG:fig/d/ve_018.jpg|Prototype ballot summary page: final check, progress, feedback, back/proceed (Fig. 3)]
+- Voting involves people from ALL walks of life with almost no training → it must be easy and accessible.
+**Example (India):** EVM ballot unit shows candidate name + party SYMBOL + photo (helps non-readers), a beep confirms the vote, and VVPAT shows a paper slip for 7 seconds = feedback + receipt; the NOTA button is at the end.
 
 ## More figures from the reading
 [FIG:fig/d/ve_r_v23_p03_0.jpg|Voter information site with appointment mechanism after registration (Fig. 2)]
@@ -2532,20 +2695,30 @@ From a **winning 2014 “Voting Systems of Tomorrow” competition entry**: desi
 | ✎ Exam tip: Problems (turnout, butterfly ballot, errors) → heuristic method → process recommendations (one-stop, accounts, appointments) → ballot recommendations with principles → Indian EVM/VVPAT as example. |
 
 # T25 Wayfinding in Long-Term Care (Wayfinding for Older Adults)
-
 Source: Tonya L. Watson, "Wayfinding" (Ergonomics in Design, Winter 2001). Related: Topic 13 (Mishler & Neider).
+| ★ In one line: Wayfinding is a whole SYSTEM planned in advance; because sight, memory and movement decline with age, the building must give older people extra support at every decision point. |
 
-## Bob's story (shows every wayfinding failure)
+## Key terms in simple words
+| Term | Simple meaning |
+| Wayfinding | Finding your way from where you are to where you want to go |
+| Decision point | Any place where the person must choose a direction — needs a sign |
+| You-Are-Here map | A map placed in the building, oriented the same way the viewer faces |
+| Landmark | A distinctive object that helps you remember a place |
+| Sensory-perceptual abilities | Seeing and hearing — e.g. reading signs in poor light |
+| Cognitive abilities | Attention, memory and planning — e.g. remembering the route |
+| Movement control | Walking, balance, reaching — e.g. stairs, long corridors |
+
+## 25.1 Bob's story (shows every wayfinding failure)
 
 Bob drives to a new County Courthouse: circles the block to find the parking entrance → can't see on entering the dark garage (eyes must dark-adapt) → only "More Parking" and "Exit" signs; worries he'll forget where he parked → walks to a service elevator by mistake; public elevator marked only on the far side → elevator buttons "LL1, LL2, 1–12" — doesn't know LL = lower level, not lobby → information-desk staff speaks too fast and softly → tiny "You Are Here" map on a far wall, has to turn his head sideways to match it with the building → wrong elevator bank → 10th floor is a sea of grey cubicles; asks a worker who angrily snaps at him → glossy room-number plates with glare → walks almost the whole floor to find Room 1022B → realises he left the papers in the car!
 
-## What is wayfinding?
+## 25.2 What is wayfinding?
 - The ability to navigate effectively through an environment — what people SEE, THINK and DO to get from one place to another. It defines our connection with the environment. (Paper focuses on indoor wayfinding and older adults.)
 - Functions involved: sensing and perceiving, visual functioning, perceptual functioning, information processing, attending, reasoning/decision making/planning, remembering, spatial processing, moving/locomoting, vestibular (balance) functioning.
 - Three ability groups: Sensory-perceptual (vision, hearing); Cognitive (attention, reasoning, memory, spatial processing); Movement control/motor.
 - Problems arise whenever the person's abilities are exceeded. "Without signs, wayfinding is reduced to a guessing game."
 
-## Design guidelines by ability (table)
+## 25.3 Design guidelines by ability (table)
 
 | Ability | Guidelines |
 | Vision | Exterior signs facing the driver, readable day and night from the car; black on white or yellow; bright, non-reflective; outside letters at least 4–5 in (10–13 cm); inside 5/8–2 in (1.6–5.1 cm); light walls, good lighting; transition lighting between outdoors and indoors |
@@ -2555,7 +2728,7 @@ Bob drives to a new County Courthouse: circles the block to find the parking ent
 | Orientation | Light and colour to highlight public destinations; mark destinations on all sides and distinguish multiple elevator banks; signs for pedestrians and vehicles to elevators/stairs; legible, accessible You-Are-Here maps with N/S/E/W, an inset showing the whole complex, aligned with the building ("forward is up"), with landmarks; signs at every decision point; floor number and room directions opposite the elevator; trained information staff, not random workers; logical room numbering |
 | Safety | Emergency call devices on each floor; extra lighting in risky areas |
 
-## Why older adults struggle more
+## 25.4 Why older adults struggle more
 - Vision: acuity declines fast from 50 to 90; useful field of view (UFOV — what one glance captures) shrinks greatly from 22 to 75; visual search gets harder with more items; slower dark/light adaptation; more affected by glare and slower to recover; poorer depth perception (30–80 yrs); need more contrast; trouble with blue-green colours.
 - Hearing: presbycusis (high-frequency hearing loss) is almost inevitable; speech perception declines from about 30.
 - Memory: working memory declines → can't hold several directions; spatial memory (remembering locations) is weaker.
@@ -2564,7 +2737,7 @@ Bob drives to a new County Courthouse: circles the block to find the parking ent
 - Processing speed: slower, especially for complex tasks → give them time.
 - Movement: slower to start, move and stop; less force control; walking speed drops 10–20% per decade after 60; attention spent on walking safely leaves less for wayfinding.
 
-## Environmental supports for older people
+## 25.5 Environmental supports for older people
 
 Sensory-perceptual: 1. more light; 2. transition areas for adaptation; 3. higher contrast on signs and numbers; 4. control glare; 5. avoid blue-green discriminations; 6. bigger print and objects; 7. non-physiological depth cues (perspective, texture); 8. contrasting trim/baseboards to show wall–door–floor edges; 9. make critical items conspicuous (size, contrast, colour, motion); 10. control background noise; 11. avoid sounds above 3000 Hz; 12. louder important sounds.
 
@@ -2579,22 +2752,40 @@ Movement: 1. seating at intervals for rest and orientation; 2. wide corridors; 3
 [FIG:fig/d/ve_r_s25_p02_0.jpg|Parking lots are part of the wayfinding system too (Watson Fig. 1)]
 [FIG:fig/d/ve_r_s25_p03_0.jpg|Elevators and directories: wayfinding is more than signs (Figs. 2–3)]
 
+## Likely exam points
+- Bob's story — each failure linked to an ability that was exceeded.
+- Define wayfinding and why it is a system, not just signs.
+- The three ability groups and design guidelines for each.
+- Why older adults struggle more: vision, attention, memory, adaptation to light, mobility.
+- Environmental supports: consistent signs at every decision point, landmarks, lighting, seating, colour cues.
+- Closing message: "know thy user".
+
 | ✎ Exam tip: Tell Bob's story briefly → define wayfinding → 3 ability groups → guideline table → age-related declines → supports (sensory, cognitive, movement) → "system, know thy user". |
 
 # UNIT G — HOSPITALS, LAW, TRANSPORT CASE STUDIES
 
 # T24 Hospital Information
+| ★ In one line: In hospitals, stressed people must read information fast and without mistakes — four case studies (ED tracking board, urine bag, checklists, medication instructions) show how visual design reduces error. |
+
+## Key terms in simple words
+| Term | Simple meaning |
+| ED (Emergency Department) tracking board | A big screen showing every patient's status so the team knows what's pending |
+| User-centred design (UCD) | Designing step by step with real users: understand → design → test → improve |
+| Status indicator | A colour or icon that tells you at a glance what stage something is in |
+| Graduated scale | The printed markings used to read a volume, e.g. on a urine bag |
+| Checklist | A written list of critical steps so none is forgotten under pressure — a cognitive aid |
+| Readability | How easy a text is to read and understand — short sentences, plain words |
 
 Four papers are grouped here because they all deal with how information is shown and used in hospitals: (A) Emergency Department tracking board, (B) urine bags, (C) checklists, (D) medication instruction sheets.
 
-## A. "Tracking Care in the Emergency Department" — ED LaunchPoint (Green, Buckley & Scott, Ergonomics in Design, Oct 2015; honourable mention, 2013 Stanley H. Caplan User-Centered Product Design Award)
+## 24.1 A. "Tracking Care in the Emergency Department" — ED LaunchPoint (Green, Buckley & Scott, Ergonomics in Design, Oct 2015; honourable mention, 2013 Stanley H. Caplan User-Centered Product Design Award)
 
-## Problem
+## 24.2 Problem
 - Electronic medical records (EMRs) should help clinicians, but in complex places like the Emergency Department (ED) they are often felt as an OBSTACLE. ED tasks are many, simultaneous, fast, technically difficult and often unclear about next steps.
 - A complex environment = many items, high interdependence, frequent and fast changes, low predictability.
 - Cerner Corporation built ED LaunchPoint, a software TRACKING BOARD, with a cross-functional team (clinical strategists, business analysts, software architects, interaction designers, usability researchers).
 
-## User-centred design (UCD) process
+## 24.3 User-centred design (UCD) process
 
 Understand users → create a vision → iterative design + usability testing → validate and deliver.
 - Early research: site visits with 72 ED physicians in the USA, Canada, UK and Australia (community hospitals to large networks); interviews, usage metrics, observation; measured steps per task, errors, comments, pain points.
@@ -2612,7 +2803,7 @@ Understand users → create a vision → iterative design + usability testing �
 [FIG:fig/d/ve_020.jpg|Order-status icon iterations — colour shows stage and overdue level (Fig. 4)]
 [FIG:fig/d/ve_021.jpg|Length-of-stay meter iterations — digital time + colour progress bar (Fig. 6)]
 
-## Four redesigned features
+## 24.4 Four redesigned features
 
 | Feature | Change through iterations | Final design |
 | Orders (labs, medication, imaging, ECG) | Many confusing icons → combined by category using data-visualisation and task priority; first ring-around-icon for duration not understood | One icon per order category + a progress indicator; different degrees of COLOUR show the stage and how overdue it is |
@@ -2623,7 +2814,7 @@ Understand users → create a vision → iterative design + usability testing �
 - Final validation with 12 emergency physicians → 3 new findings (visibility of system status, error feedback) fixed before release.
 - Board segmented into patient identity (name, room, acuity), treatment, and progress → "tells the patient's story". Lesson: design should come from a process exploring WHY users need information, not just fixing issues.
 
-## B. "Evaluation of Changes to Urine Bags Designed to Improve Visual Ergonomics and Reduce Human Error" (Sihombing et al., Ergonomics in Design, 2026; Hasan Sadikin Hospital, Indonesia)
+## 24.5 B. "Evaluation of Changes to Urine Bags Designed to Improve Visual Ergonomics and Reduce Human Error" (Sihombing et al., Ergonomics in Design, 2026; Hasan Sadikin Hospital, Indonesia)
 - Medical error = failure of a planned action or use of a wrong plan (Institute of Medicine). Unsafe care is among WHO's top 10 causes of death and disability. Workload, fatigue and distraction contribute; constant switching between visual tasks causes visual fatigue.
 - In ICUs, urine output monitoring detects acute kidney injury and guides fluid balance — must be FAST and ACCURATE. Automatic urinometers are costly, so manual bags are used; their small, low-contrast markings are hard to read under time pressure or from a distance.
 - Modified bag (same 2600 mL capacity): (1) FLOAT devices (15 mm polyethylene floats in 3 transparent guide channels) to show the fluid level; (2) ENLARGED high-contrast scale markings; (3) COLOUR-CODED bands (matte ink).
@@ -2633,7 +2824,7 @@ Understand users → create a vision → iterative design + usability testing �
 - Why it matters: 6 m = reading from the nursing station or foot of the bed → fewer steps, less contact (infection control), multi-patient monitoring. At short distances both bags are easy (ceiling effect); around 6 m the standard bag hits its perceptual limit.
 - Lesson: SMALL, LOW-COST visual changes (salience, size, colour, a moving indicator) reduce error.
 
-## C. "Checklists: A Review of Their Origins, Benefits, and Current Uses as a Cognitive Aid in Medicine" (Chaparro, Keebler, Lazzara & Diamond, Ergonomics in Design, April 2019)
+## 24.6 C. "Checklists: A Review of Their Origins, Benefits, and Current Uses as a Cognitive Aid in Medicine" (Chaparro, Keebler, Lazzara & Diamond, Ergonomics in Design, April 2019)
 - Cognitive aids (mnemonics, posters, pocket cards, calculators, checklists) extend memory, attention and thinking. 88.8% of hospital quality leaders said their hospitals use checklists.
 - Origin: 1935 crash of Boeing Model 299 (B-17 prototype) — pilots forgot to release the "gust lock" on the elevators; 2 of 5 died. The plane was too complex to remember every step → checklists → now mandatory in aviation (FAA, EASA).
 - Definition (Hales et al.): a list of action items arranged consistently so the evaluator can record presence or absence of each item.
@@ -2652,7 +2843,7 @@ Understand users → create a vision → iterative design + usability testing �
 - Barriers: fear of losing independence; imposed by administration; ignores local situations; adds complexity; seen as a sign of weakness.
 - Solutions: involve users in design (ownership); fit the checklist into the wider system; revise over time; check a checklist is the right tool; share mishap stories (crew resource management) — using a checklist is "do no harm", not lack of skill (Gawande).
 
-## D. "Making Medication Instructions Usable" (Klein & Isaacson, Ergonomics in Design, Spring 2003)
+## 24.7 D. "Making Medication Instructions Usable" (Klein & Isaacson, Ergonomics in Design, Spring 2003)
 - Real dilemmas: give the baby's dose if there's a rash? "Take with food" — does a cookie count? Did anyone check my other medicines? → effective medicines can become POISONS if instructions aren't understood. 2.5 billion prescriptions filled in 1998; compliance depends on UNDERSTANDING.
 - Problems in commercial information sheets: PHYSICAL (9-pt type, dot-matrix low contrast, multiple fonts, lots of capitals, tight line spacing → lateral masking, fully justified text); LANGUAGE (12th-grade "fairly difficult" readability, 15.7-word average sentences, some 35+ words, passive voice, jargon like "drug-induced photosensitivity"); ORGANISATION (prose paragraphs, few bullets/boxes, hard to find "Where do I store this?" or "Can I have a beer?").
 - Redesigned "human-factored" sheet: 14-pt type; laser print for contrast; flush-left ragged-right; mostly lowercase with a few capitals; short sentences, simple words, active and positive statements (9th-grade "plain English"); task-centred order (name, then purpose — the order users expect); bold headings; side effects in bulleted "minor" and "serious" boxes; spacing to show structure.
@@ -2665,13 +2856,29 @@ Understand users → create a vision → iterative design + usability testing �
 [FIG:fig/d/ve_r_v24_p07_1.jpg|Care delivery window — final design (Fig. 7)]
 [FIG:fig/d/ve_r_v24_p14_0.jpg|Volume-reading error by viewing distance: modified vs standard urine bag]
 
+## Likely exam points
+- ED LaunchPoint: problem, UCD process, and the four redesigned features (colour status, icons, progress, layout).
+- Urine bag redesign: bigger, clearer scale, colour bands, float — and the error reduction.
+- Checklists: origin in aviation, types (read-do, do-confirm), benefits, the central-line infection checklist.
+- Medication instructions: plain language, larger type, headings, icons, timing tables.
+- Common thread: visibility, legibility and organisation for stressed users.
+
 | ✎ Exam tip: Exam tip for Topic 24: Start with "information in hospitals must be visible, legible and organised for stressed users", then give the 4 examples with problem → design change → result. Mention colour + progress indicators (ED board), float + big scale + colour bands (urine bag), checklists (origin, types, benefits, barriers), and instruction-sheet redesign (14 pt, plain English, boxes). |
 
 # T26 Litigation and Human Factors (Forensic Human Factors)
-
 Sources: (A) Kenneth Nemire, "Cognitive Human Factors in Litigation" (Ergonomics in Design, Jan 2011); (B) Fairbrother, Readdick & Shea, "A Forensic Investigation of a Portable Crib Collapse" (Ergonomics in Design, Winter 2008).
+| ★ In one line: Forensic human factors explains accidents in court by asking what a normal person could perceive, understand and do; the crib case shows products must be tested with their real users, including children. |
 
-## A. Cognitive human factors in litigation
+## Key terms in simple words
+| Term | Simple meaning |
+| Forensic human factors | Using human-factors science to explain accidents in legal cases |
+| Litigation | A court case — one side sues the other |
+| Information processing stages | Perceive → understand → decide → act; an accident can fail at any stage |
+| Foreseeable misuse | A use the designer did not intend but should have expected |
+| Naturalistic decision making | How people really decide under stress and time pressure, not in ideal conditions |
+| Torque | Turning force — used to test how easily a child could twist the crib rails |
+
+## 26.1 A. Cognitive human factors in litigation
 - Seemingly simple acts go terribly wrong (buying fish food → broken ankle). Human factors experts explain these in court using the human information-processing model: detection → perception → attention → memory → decision making → action.
 - Falls and motor-vehicle accidents are among the commonest causes of injury and lawsuits. Product-liability cases ask about foreseeable use and misuse and whether warnings were effective.
 
@@ -2684,7 +2891,7 @@ Sources: (A) Kenneth Nemire, "Cognitive Human Factors in Litigation" (Ergonomics
 [FIG:fig/d/ve_024.jpg|Hot-pack warning: original (top) vs revised with signal word, bold, bullets, border (Nemire Fig. 2)]
 - Lesson: applying cognitive ergonomics research explains injuries and helps resolve cases; good design and maintenance could have prevented them.
 
-## B. Forensic investigation of a portable crib collapse
+## 26.2 B. Forensic investigation of a portable crib collapse
 - 1998: 17-month-old Danny Keysar died when the hinged top railings of a Playskool Trav'l Lite portable crib folded into a V and trapped his neck. The crib: two plastic end pieces, folding floor, folding top rails, mesh sides; KNOBS at the corners rotate the rails to lock the hinge (a click was reported in the final design but not found; decals showed correct orientation).
 - Aim: not "what DID happen" but "what COULD have happened" — could a child like Danny rotate the rails?
 - THREE-FACTOR APPROACH (Schmidt & Wrisberg): the PERFORMER (users), the TASK (uses), the ENVIRONMENT (usage contexts).
@@ -2702,26 +2909,42 @@ Sources: (A) Kenneth Nemire, "Cognitive Human Factors in Litigation" (Ergonomics
 [FIG:fig/d/ve_r_v26_p06_0.jpg|The Playskool Trav'l Lite play yard involved in the case]
 [FIG:fig/d/ve_r_v26_p08_0.jpg|Knob with decal label showing correct lock orientation (Fig. 3)]
 
+## Likely exam points
+- Define forensic human factors and the role of the expert witness.
+- The information-processing stages used to analyse each accident.
+- Nemire's four cases in a table (e.g. the chair fire and Jennifer's decision).
+- The crib collapse: users (adult and child), uses, contexts; foreseeable misuse.
+- Method: torque tests and observing children in the crib.
+- Lesson: test products for children with children.
+
 | ✎ Exam tip: Define forensic HF → information-processing stages → 4 Nemire cases in a table → crib case: three-factor approach (users, uses, contexts), foreseeable misuse, torque + observation, lessons. |
 
 # T27 Visual Ergonomics in Bus Stand and Aircraft Interior (Case Study)
-
 Source for the aircraft part: Marstall, Miller & Poisson, "Collaboration in the Cockpit: Human–System Interaction Beyond the Autopilot" (Ergonomics in Design, Jan 2016). The bus-stand part is a class case study — apply the course principles (template below).
+| ★ In one line: In the cockpit, a confusing attitude indicator nearly caused a crash; a context-aware "artificial wingman" that speaks alerts is proposed — and the same thinking applies to bus stands and aircraft cabins. |
 
-## A. Aircraft interior: the cockpit near-disaster
+## Key terms in simple words
+| Term | Simple meaning |
+| Attitude indicator | Cockpit instrument showing the plane's tilt (bank) and nose up/down (pitch) |
+| Spatial disorientation | The pilot's body senses give a wrong idea of the plane's position, e.g. in clouds or at night |
+| Context-aware system | A system that knows the situation (e.g. "cruise should be level") and warns when things don't match |
+| Foveal vision | The small sharp centre of vision — the pilot must look directly at an instrument to read it |
+| Auditory alert | A spoken or sound warning, useful when the eyes are busy |
+
+## 27.1 A. Aircraft interior: the cockpit near-disaster
 - Night flight in a two-seat F-4 Phantom II, dark overcast, no ground lights, level at 24,000 ft. A radio call came; the back-seater said "I've got it" and shook the stick (normal handover signal). The pilot assumed "it" meant the aircraft and looked down to write on his kneepad — but the other pilot only meant the radio information and had accidentally bumped the stick. NOBODY was flying.
 - Wingman: "Lead, where are you going?" — the plane was upside down, diving through 15,000 ft at 400+ knots. Recovered just in time in a narrow valley.
 - Type 1 (unrecognised) SPATIAL DISORIENTATION: the inner-ear semicircular canals can't sense rotation slower than 2°/s², so neither pilot felt the slow roll.
 - USAF: 72 spatial-disorientation mishaps since 1993 → 101 lives, 65 aircraft, $2.32 billion.
 - Root cause: communication — the standard handover protocol requires confirming ("You've got the aircraft"); tandem seating (one behind the other, for aerodynamics) removed the visual cue of seeing each other.
 
-## Traditional attitude indicator problems
+## 27.2 Traditional attitude indicator problems
 - Sperry attitude indicator (1929): artificial horizon — blue sky, brown ground, white horizon line, yellow dot = nose; like looking through a hole in the nose.
 - Controversy: should the HORIZON move (Doolittle: pilot and aircraft are one frame, so the aircraft symbol shouldn't move) or the AIRCRAFT symbol move (principle of the moving part — the part the pilot controls should move, as in reality)? US instruments arguably violate the principle of the moving part; training makes it hard to change.
 - Needs FOVEAL fixation — unlike real visual flight where the horizon is seen in peripheral vision → checked less often, competes with other central-vision tasks.
 [FIG:fig/d/ve_026.jpg|Traditional Sperry-style attitude indicator: nose down, 30° left bank]
 
-## Redesign: a context-aware "artificial wingman"
+## 27.3 Redesign: a context-aware "artificial wingman"
 - Goals: (a) use context (e.g., "cruise" phase should be straight and level) to give AUDIBLE alerts of unexpected attitude, so the pilot needn't stare at the instrument; (b) give real-time audible + visual recovery instructions.
 - Display: aircraft symbol shown banked, a grey wedge enlarges the cue, command text "BANK RIGHT" (also spoken), green chevron pitch status pointer.
 [FIG:fig/d/ve_027.jpg|Redesigned attitude stabilisation display with 'BANK RIGHT' command]
@@ -2729,7 +2952,7 @@ Source for the aircraft part: Marstall, Miller & Poisson, "Collaboration in the 
 - Should the aircraft take control? Automatic Ground Collision Avoidance System recovers within 1.5 s of the point of no return. Fitts (1951): use human judgement, but machines sense faster. A 2013 pilot, disoriented at night, ejected and died — displays needing foveal fixation are not enough in time-critical stress.
 - Lessons: standardised two-way human–computer communication (like the pilots' handover protocol), systems that understand long-term goals and only speak up for unexpected events, tone of alerts, human limits.
 
-## B. Bus stand — case-study template (apply course principles)
+## 27.4 B. Bus stand — case-study template (apply course principles)
 
 Use this structure for a bus stand (e.g., Nashik CBS or any city bus station) in the exam:
 
@@ -2743,9 +2966,17 @@ Use this structure for a bus stand (e.g., Nashik CBS or any city bus station) in
 | Elderly / disabled | Steps, poor lighting, small print | Ramps, seating, good lighting, tactile paving, large print (Topic 25) |
 | Safety | Buses reversing, platform edges | Painted floor markings, yellow edge lines, warning signs with signal word + consequence (Topics 16, 19) |
 
-## Aircraft cabin (passenger interior) — quick points
+## 27.5 Aircraft cabin (passenger interior) — quick points
 
 Seat-row numbers and letters on overhead bins; lit exit signs and floor-path lighting; seat-belt and no-smoking signs (pictogram + light + chime = redundancy); safety cards (pictorials must be tested — many have low comprehension, Topic 19); lavatory "occupied" indicator (status display).
+
+## Likely exam points
+- Narrate the cockpit near-miss and explain spatial disorientation.
+- Problems with the traditional attitude indicator (moving part, needs foveal fixation).
+- The context-aware redesign: audible alerts like "Bank Right", two-way communication, tone of voice.
+- Questions about automation: timing, false alerts, trust.
+- Bus stand: problem → solution → principle table (signage, timetables, announcements, elderly users, safety).
+- Aircraft cabin: row numbers, lit exits, seat-belt sign, safety cards, lavatory indicator.
 
 | ✎ Exam tip: For aircraft: narrate the near-miss → spatial disorientation → attitude indicator problems (moving part, foveal fixation) → context-aware redesign → automation questions. For bus stand: use the table — problem → solution → which principle. |
 
@@ -2909,3 +3140,55 @@ Class lecture — no reading. Use this one-page map to revise every topic:
 
 10. Test with real users in real contexts — eye-tracking, simulators, observation, iterative redesign.
 
+# Camera Usability — Kodak EasyShare-One (extra reading)
+Source: Steven M. Belz, "Development of a New Photographic Experience", Ergonomics in Design, Fall 2006 (won the 2005 HFES User-Centered Product Design Award).
+| ★ In one line: Kodak used more than 50 user studies in five countries to design a camera around how people SHARE photos, and fixed problems such as a hinge twisted the wrong way by following POPULATION STEREOTYPES instead of adding warning labels. |
+
+## Key terms in simple words
+| Term | Simple meaning |
+| User-centred design (UCD) | Designing with real users at every step: ask → design → test → improve |
+| Focus group | A small group discussion to learn what users need and like |
+| Usability testing | Watching users try a design on real tasks to find problems |
+| Population stereotype | The way MOST people expect a control to work, e.g. turn clockwise like a car key |
+| Affordance | A physical feature that shows how to use something, e.g. pulling the Wi-Fi card out = Wi-Fi on |
+| Part-task / whole-task test | Testing one step of a workflow vs. the whole job from start to end |
+| Discount usability testing | Quick, cheap tests that look for the main problems instead of exact numbers |
+
+## 1. Background — from film to digital sharing
+**Digital cameras still copied the film experience; Kodak wanted to design for sharing.**
+- Kodak's history: "You press the button, we do the rest" (George Eastman, 1888); Brownie camera (1900, $1); first digital patent 1976; Apple QuickTake 100 (1994) — the first consumer digital camera (8 pictures, 640 × 480).
+- With FILM, taking and sharing photos were separated by TIME (developing) and TECHNOLOGY (camera vs. album). With DIGITAL, a photo can be seen on the LCD at once and sent anywhere wirelessly.
+- Sharing used to mean prints; now it is camera screen, TV, computer, e-mail and the web — for yourself, people near you and people far away.
+
+## 2. Method — more than 50 studies in 5 countries
+- Focus groups and interviews (USA, Canada, Germany, France, Japan) gave: a USE MODEL of how people share photos, how the LOOK of a product changes what people think it can do, FEATURE TRADE-OFFS (big screen vs. small camera), and the design direction.
+- Then usability tests on physical models and on the interface; the process was ITERATIVE and NON-LINEAR — urgent problems were tested first, smaller ones solved by known principles.
+- Measures: task COMPLETION and ACCURACY plus ENJOYMENT and preference — time on task was given less weight because the camera is for fun, not speed.
+- 80+ people rated 5 candidate screen designs online; the best was refined using their comments.
+
+## 3. Physical design decisions
+- ROTATING, FLIPPING LCD: users feared a large screen would break, so it folds shut to protect itself — no separate case needed, and the camera slips into a pocket.
+- ZOOM CONTROL: users given unlabelled controls agreed zoom-in = RIGHT/UP, zoom-out = LEFT/DOWN; horizontal was preferred, so a horizontal control was used.
+- HINGE STORY (most quotable): prototypes broke because users twisted the screen the WRONG WAY. Users expected a CLOCKWISE twist, like turning a car key. About 20 warning labels were tried and NONE worked — the stereotype was too strong — so engineers REVERSED the hinge. Lesson: change the design, don't add a warning.
+- Wi-Fi card: pulled OUT = radio ON and searching for networks; pushed IN = OFF. The card's position itself shows the state (affordance + feedback).
+- Power: opening the screen turns the camera ON; closing it puts it to sleep — no hunting for the power button.
+
+## 4. Interface design decisions
+- Two main buttons: MENU (browse by recent, favourites, album, date, place — more than 1,500 photos) and SHARE (slideshow, e-mail, print, transfer). Rarely used controls appear only when needed on the touch screen.
+- GROUPS: people share with the same people again and again, so one "group" stands for many e-mail addresses — no one is forgotten.
+- DRAWER: put many photos in the drawer and act on all at once. Example: e-mailing 3 photos to 4 people took 12 separate workflows; now it takes 1. If Wi-Fi drops, only the photos not yet sent are re-sent.
+- Albums: half the users thought albums CONTAIN photos, half thought photos BELONG to albums, so the design supports both ways of working.
+- Self-timer: the screen faces the people being photographed and shows a COUNTDOWN — better than a vague blinking light. The tilting screen also helps with over-the-head shots.
+
+## 5. Why this is a visual ergonomics topic
+- Follows population stereotypes (direction of motion), uses physical affordances to show state, gives clear feedback (countdown, card position), reduces steps, and supports different mental models.
+- "Form and function" work together: one decision (rotating screen) solved protection, power switching and new photo angles.
+
+## Likely exam points
+- Define user-centred design and list the methods used (focus groups, interviews, usability tests, online preference study) — 50+ studies, 5 countries.
+- Film vs digital sharing: separated by time and technology vs. instant and wireless.
+- The hinge story: population stereotype (clockwise, like a car key) → labels failed → design changed.
+- Zoom control stereotype: right/up = zoom in.
+- Wi-Fi card and power switch as affordances showing state.
+- Groups and Drawer: fewer workflows (12 → 1).
+- Self-timer countdown as clear feedback.
