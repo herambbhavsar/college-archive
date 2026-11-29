@@ -1,6 +1,5 @@
 # How to use
 Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus topic order. All topics are here in short form. For full explanations and figures, open "Visual Ergonomics - Detailed Notes". For answering case-study questions, use "Visual Ergonomics - Exam Special Revision".
-!Topics 9 (pesticide packaging) and 11 (critical context, Callan) had no paper in the shared folder — points are from general principles; verify with class notes.
 
 # UNIT A — EYES, SENSES, INFORMATION
 
@@ -14,10 +13,30 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 | Information (mid-20th c.) | Self-illuminated VDT (Video Display Terminal), awkward angle and distance — shift in < 100 years |
 - Stats: computer users 10% (1980) → 80%+; 1991 Harris poll — eyestrain No. 1 office complaint; 1991 NIOSH (National Institute for Occupational Safety and Health) — 88% of 66 million (>3 h/day) had eyestrain; 2004 survey — 61% worried. Eyestrain overtook carpal tunnel but is painless/slow → misdiagnosed. Children not considered. Future: computer glasses; output always visual.
 
+## Likely exam points
+- Define visual ergonomics and justify it with “the eyes lead the body” and the >80%-of-learning-through-vision figure.
+- The ancestral design brief of the eye — four features (front-facing/stereoscopic, high on the body, daytime-sharp, mobile) and why they helped survival.
+- The mismatch argument: hunter/gatherer eyes vs. 16-hour, arm’s-length, artificial-light, deadline-driven modern viewing.
+- The historical shifts: agricultural → light bulb (1870s) → Industrial Age (car, airplane, dials; distance + near) → computer/Information Age (VDT). Note the <100-year gap.
+- The statistics: 10% (1980) → >80% workforce, 185 million; 1991 Lou Harris poll #1 office complaint; NIOSH 88% of 66 million / nearly 60 million; 2004 survey 61% and >60%.
+- Why the problem is invisible: painless, slow onset, misdiagnosed as migraine or tiredness.
+- The three new duties of the eye-care practitioner (analyse, design, evaluate).
+- “Computer output will always involve the visual system” — voice input does not remove the visual load.
+- Introduction figures: 1 million interactions/second, 10 million light gradations, 7 million colour shades, retina = postage stamp with 130 million cells, new image every 1/10 s.
 # T2 Special about the senses
 - Vision dominates; takes in a LARGE amount SIMULTANEOUSLY; eye catches light → nerve signals → brain builds the picture.
 - Senses = information channels (eyes, ears, skin, proprioceptors); brain = best processor. Vision for complex/spatial/long info; hearing for short urgent signals; touch for blind users or overload. Car: eyes read road, ears hear horn, hands feel steering.
 
+## Likely exam points
+- “Vision = eyesight (eyeball receives image) + visual process (brain interprets)” — the single most quotable line.
+- Why vision is special among the senses: >80% of learning, >1 million interactions/second, retina is an extension of the brain, and it is the unavoidable output channel of all computing.
+- Label a cross-section of the eye and state the function of each part.
+- Rods vs. cones: numbers (120 million / 7 million), 17:1 ratio, ~1 million optic-nerve fibres, functions.
+- The light path in order, and the signal route: retina → optic nerve → mid-brain relay stations → visual cortex → temporal lobes → e.g. motor cortex. Speed = 423 mph.
+- Draw/explain normal eye, myopia, hyperopia and astigmatism with the 20-foot relaxed-lens condition.
+- Explain 20/20, 20/40, 20/100 and the rule about the bottom number.
+- Binocular vision: conditions for fusion; double vision; suppression vs. competition, and why competition matters more for work.
+- The seven visual skills of a computer user — a very likely list question.
 # T3 Pertinence of the eyes (HFED: Human Factors in Engineering and Design)
 - Eye: cornea → aqueous humor → pupil (iris: ~8 mm dark, ~2 mm bright) → lens (bulges for near, flattens for far) → vitreous → retina.
 | Cones | Rods |
@@ -48,9 +67,29 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 | Spatial | Knobs directly below displays |
 | Modality | Verbal task → speech in/out; spatial → visual + manual |
 
+## Likely exam points
+- The four sense organs (eyes, ears, skin receptors, muscle proprioceptors) and the claim that the brain is the most powerful information processor on earth.
+- Information as reduction of uncertainty; H = log₂N; the values 1.0, 2.0, 3.322 and 4.7 bits; Paul Revere .9/.1 → .47 bit; 68% English redundancy.
+- Eye bandwidth 1000 bits/s vs. ear 8000–10,000 bits/s; input must be filtered before reaching the brain — the reason for selective, well-designed displays.
+- Hick–Hyman law and how Hyman ruled out the number-of-options explanation; Bishu & Drury’s wiring task.
+- Direct vs. indirect sensing, and that human factors design applies **only** to indirect sensing.
+- The broad definition of “display” and the two types of indirect stimuli.
+- Dynamic vs. static information with examples, plus why on-screen text is still static.
+- The eight categories of displayed information with an example each (most-asked list).
+- Miller’s 7 ± 2, Table 3-2 values, absolute vs. relative judgement, orthogonal vs. redundant coding.
 # T4 Nonvisual modalities
 - Hearing (attention-getting → VIGILANCE), touch/tactual (braille, shaped knobs), smell (gas odorant), proprioception. Sound for short, urgent, time-based messages; reserve sound for warnings (can't escape it; too many irritate). Examples: phone vibration, reversing beeper, F/J key dots.
 
+## Likely exam points
+- **Reproduce Table 3-1 in full**, eight paired rows, attributing it to **Deatherage**. Be able to justify each row.
+- **Hearing has the advantage in vigilance tasks because it grabs attention.**
+- The status of **touch**: not used much, but relevant for **blind users** and where **sight and hearing are overloaded**; smell displays are a further option.
+- The four sense organs and the fact that stimuli come both from the environment and **from inside our own bodies** (proprioceptors).
+- A **display** is any indirect way of presenting information — the **radio** (auditory) and **braille page** (tactual) as non-visual examples.
+- **Modality compatibility**: definition (Wickens); the Wickens, Sandry & Vidulich experiment (verbal vs. spatial task × auditory/visual presentation × spoken/manual response); the two winning combinations; the “wired that way” origin.
+- Channel bandwidths: **ear 8000–10,000 bits/s vs. eye 1000 bits/s**, both far above what the brain can absorb, hence filtering.
+- Table 3-2’s sound entries (pure tones 5 levels / 2.3 bits; loudness 4–5 / 2–2.3 bits) — hearing, like vision, obeys the 7 ± 2 limit.
+- The full modality-selection procedure as a structured long answer.
 # UNIT B — SYMBOLS, TYPE, COLOUR, LAYOUT
 
 # T5 Icons, symbols and comprehension
@@ -76,6 +115,17 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 
 [FIG:fig/ve_000_67.jpg|Mandatory-action symbols with % recognised (O) and recalled a week later (R) (HFED Fig. 4-16)]
 [FIG:fig/ve_001_68.jpg|Exit-sign designs with % error — filled figures and square backgrounds did better (HFED Fig. 4-17)]
+
+## Likely exam points
+- The two design goals for a visual display (be seen clearly; be correctly understood) and why perception happens in the brain, not the eye.
+- Symbolic vs verbal signs: the recoding argument + Ellis and Dewar’s poor-viewing result.
+- “Pictures for speed, text for accuracy — combine both.”
+- The two bases of symbol–meaning association: existing recognisability vs ease of learning.
+- Three test criteria for symbols: recognition, matching, preferences/opinions (plus reaction time).
+- Cairney and Siess: symbols learned across cultures, O vs R scores.
+- Collins and Lerner’s three findings: filled > outline; square/rectangular > circular; simpler is better.
+- Easterby’s five principles, with the arrow example for figure–ground.
+- Standardisation examples: international road signs, National Park Service.
 # T6–T7 Typeface, typography and colour
 - Visibility → legibility → readability. Type matters most in poor viewing, critical info, distance, poor-vision users.
 - Stroke width:height — black on white 1:6–1:8; white on black 1:8–1:10 (IRRADIATION); low light ~1:5; luminous 1:12–1:20. Width:height 3:5 (wider 1:1 for back-lit/engraved).
@@ -86,6 +136,17 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 - COLOUR: best for search/counting; few colours for untrained users; always REDUNDANT with text/shape (colour-blind, lighting); contrast essential.
 
 [FIG:fig/ve_002_69.jpg|Stroke width-to-height ratios: black on white vs white on black (HFED Fig. 4-7)]
+
+## Likely exam points
+- Define and distinguish visibility, legibility and readability, and say which physical variables drive each.
+- The **four situations** requiring preferred typography — a guaranteed short-answer question.
+- Quote the stroke-width ratios exactly, and explain **irradiation** as the reason black-on-white must be thicker than white-on-black.
+- Explain the origin of 3:5 using the letter B, and Heglin’s objection (O, A, V).
+- Name and describe the four type classes; state that most Roman styles are about equally legible; give the uses of italic and boldface.
+- MIL-M-18012B/NAMEL: letters 1:1, numerals 3:5, with the exceptions.
+- The Mendonça paper’s thesis in one sentence: graphic design already practises ergonomics (legibility, readability, colour, gestalt, grid) but does not name or ground it in ergonomics, and that gap must close in design teaching.
+- Be able to walk through the paper’s cases, especially the eco-point redundancy triad and the 1908 vs 1933 London Underground map.
+- The two ergonomic benefits of a grid in editorial projects: reading comfort and guiding the reader.
 # T8 Alignment (Ergonomics for Beginners)
 | Guideline | Detail |
 | No ALL CAPS text | Ascenders/descenders give word shape |
@@ -103,6 +164,17 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 [FIG:fig/ve_005_72.jpg|Characters that are easily confused (Fig. 3.4)]
 [FIG:fig/ve_006_73.jpg|Character proportions: ascender, descender, x-height, line spacing, stroke width (Fig. 3.5)]
 [FIG:fig/ve_007_74.jpg|Choose a good contrast — 1 and 10 are most legible (Fig. 3.7)]
+
+## Likely exam points
+- Draw and label the man-machine model; define user interface and dialogue.
+- List the six properties used to define the user-population, and define a mental model with its three examples.
+- State why the eyes are the main information channel and what follows for people with poor eyesight.
+- The seven character guidelines (a)-(g), with **exact numbers**: capitals ≥ 1/200 of reading distance, 10 cm at 20 m, screen capitals ≥ 3 mm, B = 0.50-0.75 H, stroke = 0.10-0.16 H, line spacing = 1.5-2.0 H, character spacing = 0.25-0.5 B, line spacing ≥ 1/30 of line length.
+- Reproduce the mutual/one-way character-confusion table (O-Q, S-5, I-1, O-0; C→G, D→B, 2→Z, B→8).
+- Explain the two alignment rules — no space-justification, and line spacing scaled to line length — with the finding-the-next-line reason.
+- Figure 3.7: black-on-very-light (1) and white-on-very-dark (10) are the most legible; do not switch polarity within a task; use black on white for typing from paper, with a high refresh rate.
+- The six diagram guidelines and the four pictogram guidelines, with the knife-and-fork and door examples and the browser torch/reload icons.
+- The pointer-vs-digital table from Figure 3.9 with all four tasks.
 # UNIT C — DISPLAYS AND CRITICAL INFORMATION
 
 # T10 Digital displays and railway reservation form
@@ -122,11 +194,32 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 | Oscillator | Good if intermittent |
 - Railway form: fields in action order (journey → passengers → contact → payment); clear left labels; avoid confusable PNR (Passenger Name Record) characters; digital for exact values; status AVAILABLE / RAC (Reservation Against Cancellation) / WL (Waiting List) with colour + text.
 
+## Likely exam points
+- The four uses of dynamic information with an example response for each, plus the engine-temperature and watch-second-hand arguments.
+- The two conditions under which digital beats analogue, and the Simmonds/Galer/Baines speedometer result.
+- Reproduce Table 5-1 (Elkin, 1959) and state the conclusion: best-for-quantitative ≠ best-for-qualitative.
+- Heglin’s five factors for choosing analogue displays.
+- Scale design numbers: 1s/5s progression, 0.05–0.07 in scale unit, 20° pointer tip, 28 in viewing distance.
+- Check reading: 9 o’clock alignment, gestalt, lines between dials (Dashevsky, 1964).
+- Warning-light recommendations with all seven numbers (one light, 3–10 flashes/s with 4 best, max 3 rates, 2× background, 30°, red, 1°).
+- **Reproduce Table 6-2 in full** and explain intermittency, pitch-matching and the startle limit.
+- Adams & Trucks (1976): “yeow” and “beep” best, “wail” worst.
 # T9 & T11 Pesticide packaging; critical context (verify)
 - Pesticides: low-literacy farmers, sun, gloves → pictograms, toxicity colour TRIANGLE (red extremely, yellow highly, blue moderately, green slightly toxic), local language, visual dose, non-food shape, child-resistant cap.
 - Critical context (Callan, medical device labelling): design for real context (stress, night, noise); critical info first and prominent; consistent location; plain active words; step order = action order; contrast; colour redundant; standard symbols; warnings with signal word + hazard + consequence + avoidance.
 
+## Likely exam points
+- Reproduce the four-class Indian table (colour, signal word, LD₅₀, extra warning) and the 1/16th-of-front-label diamond rule.
+- Explain why colour alone is not enough: the search-vs-identification distinction (Christ, 1975) plus colour-deficient vision.
+- Quote Table 4-5 limits: surface colours 9, light colours preferable limit 3, geometric shapes preferable limit 5.
+- State Heglin’s two-dimension maximum for fast interpretation.
+- List the five symbol-design rules (contrast boundary, closure, simplicity, unity, standardisation).
+- Discuss the illiterate user: testing with the real population; green-means-safe misreading; pictogram understanding below the target.
+- Link warning conspicuity to the numbers (2× background brightness, ≥1° visual angle, within 30° of line of sight).
+- Name the GHS-vs-India signal-word conflict as a violation of invariance.
+- Connect pouring into drink bottles to the cognitive-physical coupling argument.
 # T12 Better drug labelling for pharmacists (Quinn et al. 2006)
+| ★ In one line: Drug dispensing is the model critical procedure, so safety comes from designing differences into the *objects* (tall-man lettering, USP ⟨17⟩ layout, redesigned packages) and forcing a check that can’t be skipped — not from telling the pharmacist to be careful. |
 - 51.5 million dispensing errors/3 billion prescriptions (98.3% accurate); 250/day pharmacy ≈ 4 errors/day; clinically important 1 in 1000.
 - 9 error types (wrong drug, strength, dosage form, quantity, label info, instructions, omission, time, deteriorated) — label influences drug, strength, form, deterioration.
 - Label anatomy: NDC (National Drug Code), brand, generic, formulation, strength, quantity, controlled symbol, Rx only, maker, expiry, lot, storage.
@@ -134,9 +227,21 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 - New template: low density, black on white, order brand → generic → strength → NDC, red for form/alerts. Test: 20 pharmacists, real bottles + EYE TRACKING, 60 labels, imaginary drug names → "after" labels faster on ALL tasks; biggest gains where old labels were unclear.
 
 [FIG:fig/ve_008_75.jpg|Examples of drug labels used in the test (Quinn et al., Fig. 3)]
+
+## Likely exam points
+- Define a critical procedure and explain why expertise increases rather than decreases risk (automatic behaviour, perceptual capture).
+- LASA: the 1-in-1,000 figure, the four similarity factors, and at least four named confusion pairs.
+- Tall-man lettering: definition, CD3 rule, bottom-up/top-down mechanism, **and the critique** — mixed evidence, 2015 null result and its limits, lab-vs-clinic gap, overuse dilution, one-in-five unaware.
+- USP ⟨17⟩: patient-first ordering, explicit directions (“2 in the morning and 2 in the evening”), 12-pt Times/11-pt Arial for critical information, 25–30% line spacing, purpose in plain words, language access with English drug names, metric-only dosing devices.
+- Gerhart et al.: failure-mode analysis + expert review + 425 simulated prescriptions, three changes (non-branded logo, high-contrast strength colour bands, 3-D tablet imagery), zero errors, FDA-approved 2011.
+- Reproduce HFED’s warning principles list (1 A–E, 2 A–D, 3 A–C) and apply at least five to drug labelling.
+- Quote Three Mile Island’s 60 auditory alarms as the classic overload/alert-fatigue example.
+- Explain why colour codes must be paired with letter/number identification (colour for search, text for identification; limit of 9 colours).
+- Name four forcing functions and say what failure each attacks.
 # UNIT D — MAPS, ROADS, SCREENS, AIRPORTS
 
 # T13 Cartography and movement in space
+| ★ In one line: Wayfinding is a *system* designed in advance, not a few signs — and because every ability it draws on declines with age, the environment must supply what the older person no longer can. |
 - Good maps "tell little white lies" (Monmonier) — suppress truth to show what matters. ABSTRACTION → INTEGRATION → CONFIGURATION.
 - Older users: decline in spatial memory and SELECTIVE ATTENTION — clutter hurts more; conjunction search slow (Treisman); guidance helps more.
 | Principle (Mishler & Neider) | Example |
@@ -148,7 +253,17 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 
 [FIG:fig/ve_009_76.jpg|1932 geographic map of the London Underground — hard to use (Degani Fig. 1)]
 [FIG:fig/ve_010_77.jpg|Wayfinding sign for older users: distinctive, consistent, simple, reassuring (Mishler & Neider Fig. 1)]
+
+## Likely exam points
+- Define wayfinding; list the three domains of functioning it draws on (sensory-perceptual, cognitive, movement control).
+- Bob’s story: be able to give 5–6 failures and name the human limitation each exceeded (especially **LL button ambiguity**, **unaligned tiny YAH map**, **glossy glare-prone room plates**, **one-sided lift marking**).
+- Letter-height rule: **outside 4–5 in (10.2–12.7 cm); inside 5/8–2 in (1.6–5.1 cm)**; **max 7 words** per sign; black on white or yellow.
+- The seven YAH-map rules (alignment, forward-is-up, cardinal directions, inset, landmarks, asymmetric location, legibility/accessibility).
+- Age data: acuity 50→90; uncorrected far acuity 30→80; useful field of view 22→75; depth perception 30→80; walking speed −10–20% per decade after 60; speech perception changes from age 30.
+- Elevator-button recommendations: “Sub #” and “Lobby”.
+- “Without signs, wayfinding is reduced to a guessing game”; “Good design and proper environmental support are typically equal-opportunity guides.”
 # T14 Road safety through Visual Ergonomics (VE), Netherlands
+| ★ In one line: Dutch study of death symbols (crosses, mourning cards) and speed messages on a road photo: the verbal message was clearest and the only one drivers accepted, crosses conveyed danger but were rejected — understanding and acceptance can split apart, and what pleases drivers is not what makes them safe. |
 - Self-explaining roads; "death roads"; 103 drivers rated 14 slides (crosses, mourning cards, text "snel?/haast?").
 | Sign | Danger | Speed |
 | Text only | 27% | 93% |
@@ -157,6 +272,15 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 | Mourning cards | 23% | 4% |
 - Crosses add DANGER without losing speed meaning; mourning cards not recognised; ~67% didn't want death symbols; "In a hurry?" wanted (75%). PLEASING ≠ SAFE; rumble strips cut accidents 15–20%; brick streets in Haren; wordy on-ramp sign caused a crash.
 
+## Likely exam points
+- Country statistics (41,526 km², 16 million people, 315 million km/day) and the four default speed limits (50/80/100/120 kph) with the rule that **signs appear only when the limit is exceptional**.
+- Study design: 103 participants (57 M, 46 F), average age 37.6, €11, 14 slides including a control, groups of 2–10, max 3 meanings per sign, 1–5 scales recoded to −2…+2.
+- Table 2 headline numbers: text only → **0.93 speed**; text + roadside crosses → **0.70 danger / 0.82 speed**; crosses only → **0.52 danger / 0.18 speed**; mourning cards → **0.23 / 0.23**.
+- Table 3: text slides comprehensibility **1.4**; mourning cards **−1.0**; crosses only beauty **−0.8**, pleasantness **−0.9**.
+- Acceptance: **67% “no”** on average for crosses/mourning cards; **75% “yes”** only for “in a hurry?”.
+- The key saying: **what pleases drivers is not always what is best for driver safety** (smooth surfaces → overestimated safe speed).
+- The ground-rock lane-narrowing field result: **15–20% accident reduction**.
+- Figure 3 as a case of signage unreadable at speed, and the victim who blamed herself.
 # T15 Password ergonomics (Moallem 2004)
 - 30 log-in pages: 7 components (title, username, password, button, forgot password, forgot username, help) but inconsistent labels (8 button labels), label above (47%) vs left (53%).
 - Users: "Login" title 74%, "User ID" 42%, "Password" 95%. STANDARD: title Log-in, User ID, Password, button Log-in, "Forgot Your User ID?", "Forgot Your Password?", "Help?"; left-aligned plain labels; same word for title & button → CONSISTENCY.
@@ -172,6 +296,16 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 - Combined cues detected ~20 ft earlier than best single cue — redundancy; whole > sum.
 
 [FIG:fig/ve_011_78.jpg|Runway hold line: dashed side = runway, solid side = taxiway (Fig. 1)]
+
+## Likely exam points
+- The FAA definition of a runway incursion, in substance.
+- The statistics: **1 per 200,000 surface operations; 1,480 incursions 1999–2002; 833 lives lost since 1972; 20% involved vehicles**.
+- The eight design goals (eye-height, conspicuity, directionality, preview, awareness-not-action, intuitive/usable/explicit, unique at a global level, compatibility/consistency/keep essentials).
+- The three markings and the change each makes, especially **yellow dashes → white dashes** and the **150 ft** centerline extent.
+- The numbers: **~20 concepts → 5 → 4; 4 workshops in 9 months from March 2002; 36 simulator pilots; 224 field pilots; 200-ft hold-line width rule; 42 ft (757) and 90 ft (747) blocked by the nose; hold line detected 20 ft sooner with surface signs**.
+- The redundancy result: **236 ft (signs), 248 ft (centerline), combination 20 ft better than 248 ft** — two weak cues beat one strong cue.
+- Field-test sites and dates: **T. F. Green, Providence RI, June 2003; Logan, Boston, September 2004**; FAA standards revision, decision expected 2005.
+- The process argument: include everyone **at the start**, not inform everyone **at the end**.
 # T17 London Underground map (Degani)
 - Geographic map (1932) confusing → Harry Beck (draughtsman) diagram 1933 ("the Diagram"); navigation INSIDE the network matters, not geography.
 - ABSTRACTION: lines at 0°, 90°, 45°; ticks for stations, rings for interchanges. INTEGRATION: interchange complexes as units (Aldgate triangle). CONFIGURATION: grid, symmetry along Central Line, strong centre (Circle Line "water flask"), expanded centre / shrunk outskirts, Thames kept. Diagonals restored after removal. Victoria Line proposal = design for users over time.
@@ -180,6 +314,16 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 [FIG:fig/ve_012_79.jpg|Beck's diagrammatic map, 1933 — straight lines, fixed angles, expanded centre (Degani Fig. 2)]
 [FIG:fig/ve_013_80.jpg|Four solutions to the 'Aldgate Triangle' complex, 1965 (Degani Fig. 4)]
 [FIG:fig/ve_014_81.jpg|The underlying grid compared with Mondrian's painting (Degani Fig. 7)]
+
+## Likely exam points
+- Monmonier’s quote about maps telling “a multitude of little white lies” and why generalisation is necessary.
+- The **three levels — abstraction, integration, configuration** — with a London example of each.
+- **Dates:** network from 1870; merger 1907; Stingemore designer 1926–1932; geographic map 1932; Beck’s work in 1931, first Diagram 1933 (first rejected as “too revolutionary”); gentleman’s agreement 1937; rectangular period 1941–1959; dismissal 1959 (Hutchinson’s design); Aldgate sketches 1965; Victoria Line revision submitted 1961; Garbutt version 1964; Beck gave up 1965, died 1974; current Diagram 2012; 80 years of extensibility.
+- Beck’s biography: electrical draughtsman, **29 years old**, no graphic design experience; paid nothing or **5–10 guineas**; Diagram reproduced **more than 60 million times a year** by others.
+- The **three permitted orientations (0°, 90°, 135°)** and the **five formal constraints**.
+- The Aldgate Triangle: four solutions, rectangular (4a, 4c) vs triangular (4b, 4d), white line connector, Monument–Bank escalator.
+- Configuration devices: horizontal symmetry axis along the **Central Line**; the **water flask** strong center; dynamic tension of the diagonals; the **loss and return of the diagonals**; Garbutt’s **West Ham–Upminster** diagonal that is really horizontal; the **distortion map** (reference points **Charing Cross and Hammersmith**); the **relaxed grid / Mondrian**.
+- The Victoria Line “advanced marketing” strategy — publish the adjusted Diagram before the line exists so the pattern never changes.
 # UNIT E — SAFETY, WARNINGS, ENFORCEMENT
 
 # T18 Poison to the touch (Senders; Bogner)
@@ -203,6 +347,15 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 - Systems thinking (image-based adjudication); ticket = touches whole system → concurrent team (users, vendors, beat police, graphic designer); pocket-size book; 9 violations = 80% → CHECK BOXES; handwriting on LEFT (right-handers standing); white front, ORANGE back with adhesive strip (forcing); handheld defaults; instructions tested until no misreading; users' MENTAL MODEL of 3 options adopted. Lessons: business language, design as investment, compare with current design.
 
 [FIG:fig/ve_016_83.jpg|The redesigned Chicago violation notice (parking ticket), 1990]
+
+## Likely exam points
+- The headline numbers: **10 % → 65 % payment; 17 million unpaid tickets / $420 million; $65 m revenue; $5 m annual cost reduction; 7 % contested, ¾ by mail; 3 m + 1 m tickets/yr; 12,000 officers; 40 aides; 9 violations = 80 %; 10-month deadline.**
+- The **adhesive-strip forcing function** — the best single “visual ergonomics” story in the course.
+- The **left/right reversal** argument (right-handed writer standing in the street).
+- **Two legal options vs three real options** and why the three-box design also sorted the mail.
+- The **five lessons learned**, especially concurrent engineering and “as good as needed” testing.
+- The **Wickens Type II** argument: compare with current practice, not with nothing.
+- Name the source: **Fryklund, 2000.**
 # UNIT F — ILLUSION, ELECTIONS, WAYFINDING
 
 # T22 Jugglery with colour (Williams 2012)
@@ -223,6 +376,14 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 
 [FIG:fig/ve_017_84.jpg|The 2000 Florida 'butterfly ballot' — about 50,000 votes discarded (Gable et al. Fig. 1)]
 [FIG:fig/ve_018_85.jpg|Prototype ballot summary page: final check, progress, feedback, back/proceed (Fig. 3)]
+
+## Likely exam points
+- The four headline numbers: **turnout 31st of 34**; **50,000 votes discarded** by the butterfly ballot; **11 % of students’ ballots had at least one error**; **25 % of voters arrive between 5 and 7 p.m.**
+- Name the three process recommendations (**one-stop shop, voter accounts, appointment option**) and the nine ballot recommendations **with their principles**.
+- Explain the **ballot order effect**, the randomisation fix, and the **two constraints** on it (same order on return to a contest; practice-ballot mismatch).
+- Universal-design point: designing for older/disabled voters **makes voting simpler for everyone**.
+- State the authors’ own **limitation** — heuristic evaluation only, real user testing still needed — and that **online voting was left out for security**.
+- Name the source: **Gable et al., 2016.**
 # T25 Wayfinding for older adults (Watson 2001)
 - Bob's courthouse story (garage dark, "LL" buttons, tiny map, glare). Wayfinding = what people SEE, THINK, DO to move; abilities: sensory-perceptual, cognitive, motor; "without signs, a guessing game".
 | Ability | Guideline |
@@ -273,3 +434,15 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 
 [FIG:fig/ve_026_93.jpg|Traditional Sperry-style attitude indicator: nose down, 30° left bank]
 [FIG:fig/ve_027_94.jpg|Redesigned attitude stabilisation display with 'BANK RIGHT' command]
+
+# Washroom Usability (extra reading)
+## Likely exam points
+- **Name and define all five attendants, in order, with a symptom and a remedy for each** — the near-certain question.
+- State the **four-step failure pattern** and the designer’s cost excuse that the article rebuts.
+- Give the **dark-hands / darker-skin discrimination** finding with its mechanism (sensor performance varied with real lighting and location), its double harm, and its lesson (representative user testing).
+- Quote the five concluding design rules.
+- Explain why the timed faucet is **poor, coercive persuasive technology**, and give discretization (Srivastava & Shu) as the non-coercive alternative.
+- Explain **calm technology** (Weiser & Brown) and Gaver’s gurgle as the fix for the indifferent attendant.
+- Give the four sidebar factors that make the restroom a unique space (professional tech moved to public; disgust forcing gestures; maintenance gap plus spare fixtures; the great equalizer).
+- Give the number: hand-hygiene compliance **30–70%** in the best Western hospitals.
+- Explain why “the future will be touchless” makes this a general problem, and list the named application domains.
