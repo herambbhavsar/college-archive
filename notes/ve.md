@@ -435,7 +435,20 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 [FIG:fig/ve_026_93.jpg|Traditional Sperry-style attitude indicator: nose down, 30° left bank]
 [FIG:fig/ve_027_94.jpg|Redesigned attitude stabilisation display with 'BANK RIGHT' command]
 
-# Washroom Usability (extra reading)
+# Washroom Usability — 5 attendants and feedback rules (extra reading)
+| ★ In one line: Automatic washroom fixtures (taps, soap, dryers, flush) fail because they give NO FEEDBACK — the article names 5 "technological attendants" and gives one feedback rule for each. |
+- FOUR-STEP FAILURE: design affords touchless use → user tries a simple action → nothing happens → "Try again? Is it working? Am I doing it right?"
+- Designer's excuse (rebutted): "Why add feedback and cost for such a simple service?" Norman: people learn smart devices by trial and error, "with endless feelings of frustration".
+| Attendant | What goes wrong | Design rule (feedback rule) |
+| 1 INDIFFERENT | No feedback; users do a "rain dance" of guessed hand moves | Give FEEDBACK so the user's misunderstanding can be corrected |
+| 2 PASSIVE-AGGRESSIVE | Hidden limits — short timed water bursts cut you off mid-wash | Don't override the user's goal unless the user is INFORMED through feedback |
+| 3 TACTLESS | Assumes your state — autoflush fires early or never | Tell users which STAGE of the interaction they are in |
+| 4 UNTIMELY | Slow, no progress shown; soap drops after hands leave | Give IMMEDIATE feedback; if impossible, show PROGRESS |
+| 5 UNDERPERFORMING | Worse than the manual tap (lukewarm drizzle, can't wash oily hands) | Must be EQUALLY OR MORE USABLE than manual operation |
+- DISCRIMINATION: sensors failed more often for DARK HANDS / darker skin → test with REPRESENTATIVE users. Hand-hygiene compliance only 30–70% even in the best hospitals.
+- Fixes named: CALM TECHNOLOGY (Weiser & Brown), sound cue like Gaver's "gurgle", progress lights, non-coercive persuasion (discretization) instead of timed bursts.
+- Same rules apply to ATMs, ticket kiosks, parking machines, vending machines, lifts, hotel room controls — "the future will be touchless".
+
 ## Likely exam points
 - **Name and define all five attendants, in order, with a symptom and a remedy for each** — the near-certain question.
 - State the **four-step failure pattern** and the designer’s cost excuse that the article rebuts.

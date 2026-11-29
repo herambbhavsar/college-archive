@@ -2749,7 +2749,7 @@ Seat-row numbers and letters on overhead bins; lit exit signs and floor-path lig
 
 | ✎ Exam tip: For aircraft: narrate the near-miss → spatial disorientation → attitude indicator problems (moving part, foveal fixation) → context-aware redesign → automation questions. For bus stand: use the table — problem → solution → which principle. |
 
-# Washroom Usability (extra reading in the course folder)
+# Washroom Usability — 5 attendants and feedback rules (extra reading)
 Source: Ophardt & Jamieson, “Feedback Fundamentals: Interactions Flush With Frustration” (2019).
 
 ## 28.1 The opening scenario and the four-step failure pattern
