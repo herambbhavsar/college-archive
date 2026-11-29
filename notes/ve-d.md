@@ -155,6 +155,10 @@ Compatibility = how well stimuli and responses match human expectations. The mor
 | Spatial | Physical arrangement of controls matches their displays | Five knobs in a row directly below five displays (not in a column at the side) |
 | Modality | Some stimulus–response sense combinations suit some tasks better | Verbal task → spoken input + spoken response; spatial task → visual input + manual response (Wickens et al., 1983) |
 
+## More figures from the reading
+[FIG:fig/d/ve_r_v05_p01_0.jpg|Principal features of the human eye — cornea, lens, iris, pupil, retina, fovea, optic nerve (HFED Fig. 4-1)]
+[FIG:fig/d/ve_r_v03_p06_0.jpg|Modality compatibility: verbal tasks are fastest with auditory input + spoken response, spatial tasks with visual input + manual response (HFED Fig. 3-1)]
+
 | ✎ Exam tip: For "pertinence of the eye", explain eye structure (rods/cones/fovea/accommodation), then display concepts: direct vs indirect, coded vs reproduced, static vs dynamic, the 8 information types with examples, Table 3-1 auditory vs visual, and the 4 types of compatibility with examples. |
 
 # T4 Nonvisual Modalities
@@ -285,6 +289,11 @@ Source: same HFED pages as Topic 5 (92–93, 99, 103–106, 108–110, 128). Her
 - For distance signs, design for a Snellen acuity of 20/40 (Table 4-3: e.g., at 20 ft letters about 0.8–1.4 in high depending on stroke ratio; at 100 ft about 4–7 in).
 - Larger letters are needed for low contrast or poor illumination.
 
+## More figures from the reading
+[FIG:fig/d/ve_r_v05_p04_0.jpg|How stroke width-to-height and width-to-height ratios are measured (HFED Fig. 4-6)]
+[FIG:fig/d/ve_r_v05_p06_0.jpg|NAMEL / AMEL letter and numeral font, designed for legibility on instruments (HFED Fig. 4-8)]
+[FIG:fig/d/ve_r_v05_p09_0.jpg|Regularly spaced type vs close-set (high-density) type used in a reading-speed study (HFED Fig. 4-9)]
+
 | ✎ Exam tip: Visibility/legibility/readability → 4 critical conditions → stroke width + irradiation → 3:5 ratio → 4 type classes → point size facts → design signs for 20/40. |
 
 # T7 Visual Ergonomics of Typography and Colour
@@ -360,6 +369,9 @@ Source: Jan Dul & Bernard Weerdmeester, Ergonomics for Beginners, pp. 46–49, 5
 - Computer speech can now sound human; sometimes the user must know it is a machine because it changes how they react (telephone voice-response systems).
 - Sound should be RESERVED FOR WARNING SIGNALS: sounds reach us from all directions, we cannot escape them and need not be at a particular spot. In monitoring tasks, missed signals increase over time if only vision is used; a bell or buzzer at the limit makes it easier.
 - Fig. 3.9: adapt the display to its objective (choose digital, analog or warning display based on what the user needs).
+
+## More figures from the reading
+[FIG:fig/d/ve_r_v08_p04_0.jpg|Longer lines need wider line spacing (Ergonomics for Beginners Fig. 3.6)]
 
 | ✎ Exam tip: Write each guideline as a heading + reason + example; mention capitals, justification/left alignment, typeface, confusable characters, size rule (1/200), line spacing vs line length, contrast, polarity; end with sound for warnings. |
 
@@ -449,6 +461,13 @@ The same principles judge an IRCTC/railway reservation form:
 - Clear labels in sentence case, left-aligned, adequate size and contrast (Topic 8); avoid confusable characters in codes (PNR, train numbers: 0/O, 1/I).
 - Use digital display for exact values (fare, seat number, PNR); status indicators for availability (AVAILABLE / RAC / WL with colour + text, redundant coding); warning colour only for errors.
 - Example of a good change: showing "WL 23" in red AND text, "Available 45" in green AND text.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_v08_p05_0.jpg|Adapt the display to the objective: analog dial vs digital counter for reading, estimating, setting and controlling (Ergonomics for Beginners Fig. 3.9)]
+[FIG:fig/d/ve_r_v10_p02_0.jpg|Types of displays used for quantitative information: fixed scale/moving pointer, moving scale, counters and digital (HFED)]
+[FIG:fig/d/ve_r_v10_p04_0.jpg|Colour-coded zones on instruments read qualitatively — normal (green), caution (yellow), danger (red) (HFED Fig. 5-10)]
+[FIG:fig/d/ve_r_v10_p04_1.jpg|Coded zone markings and how many people read their intended meaning correctly (HFED Fig. 5-11)]
+[FIG:fig/d/ve_r_v10_p05_0.jpg|Check-reading panel: when all normal readings point to 9 o'clock, a deviant dial stands out at once (HFED Fig. 5-12)]
 
 | ✎ Exam tip: Know user needs (check vs qualitative vs quantitative reading) → digital vs analog + Heglin's rules → coded zones & 9 o'clock alignment → status lights & redundancy → warning-light guidelines → representational displays & situation awareness → auditory principles + alarm table → apply to the reservation form. |
 
@@ -543,6 +562,9 @@ National Drug Code (NDC); brand name; generic/chemical name; dosage formulation 
 - Bottle test: "after" labels were significantly faster for ALL tasks. Only 2 errors (wrong expiry date, both on "before" labels, caught immediately).
 - Eye tracking: little gain where the old label was already clear and consistent; big gains where the old label was unclear, small or inconsistent. Significant improvements: time to identify generic names and strengths; fewer fixations for formulations and expiry dates; shorter fixations for dosage strength.
 - Conclusion: combining aviation human-factors guidelines with pharmacy guidelines produced a label that is faster to use → likely fewer real-world errors, lower mental workload, better efficiency.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_s18_p03_0.jpg|Look-alike ampuls with minimal differentiating packaging (Mill, 1985)]
 
 | ✎ Exam tip: Error statistics → users of the label → 9 error types (4 targeted) → label anatomy → key guidelines (hierarchy, contrast, redundancy, consistency, no clutter) → testing method (bottles + eye tracking, imaginary names) → results → conclusion. Draw a before/after label sketch. |
 
@@ -641,6 +663,9 @@ Source: Steyvers & Johnson, "Making Road Safety Visible" (Ergonomics in Design, 
 - Bad example: a "friendly" sign warning of an on-ramp traffic light had too much small text; drivers merging at 50 km/h had no time to read it → a colleague was rear-ended.
 - Conclusion: designing safe road environments needs skill AND art; a message may be correct but rejected emotionally, or pleasant but unclear. Infrastructure and markings can improve compliance without heavy enforcement.
 
+## More figures from the reading
+[FIG:fig/d/ve_r_s14_p01_0.jpg|Slides used to compare speed-compliance messages: control, mourning cards, painted text + cross, roadside crosses (Fig. 1)]
+
 | ✎ Exam tip: Context (Dutch sustainable road safety, self-explaining roads) → symbols tested (crosses, mourning cards, text) → method → results table → acceptance problem → "pleasing ≠ safe" → rumble strips/bricks examples → bad on-ramp sign example. |
 
 # T15 Password Ergonomics: Designing Better Log-in Pages
@@ -692,6 +717,12 @@ Source: Abbas Moallem, "Designing More Effective Log-In and Sign-In Pages" (Ergo
 - Lesson: STANDARDISATION and CONSISTENCY reduce confusion in a task people repeat many times a day (links to conceptual compatibility, Topic 3).
 
 **Example:** Indian banking apps using "Customer ID", "User ID", "Login ID", "MPIN" for similar things — a standard would reduce errors and lockouts.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_m15_fig1.jpg|Components of a log-in / sign-in page (Moallem Fig. 1)]
+[FIG:fig/d/ve_r_m15_fig4.jpg|Password field label: users and websites both prefer "Password" (Fig. 4)]
+[FIG:fig/d/ve_r_m15_fig5.jpg|Push-button label: "Log In" preferred (Fig. 5)]
+[FIG:fig/d/ve_r_m15_fig6.jpg|A typical log-in page — User ID, Password, Login, forgot links, help (Fig. 6)]
 
 | ✎ Exam tip: Problem → two-part method → 7 standard components → inconsistencies found (with %) → user preferences → final standard table → why consistency matters. Sketch the ideal log-in page. |
 
@@ -750,6 +781,10 @@ Source: Andre, Chrysler, Estes, Olmos, Hannon & Andrews, "Better Taxiway Surface
 - Elements designed to work together as safety nets and give redundancy (if snow covers one, others still show).
 - Modified centreline alone: runway detected at 248 ft; painted signs alone: 236 ft; COMBINED: about 20 ft further than the best single cue. Two weak signals together crossed the detection threshold earlier than one strong signal (stopping-rule models; Townsend & Ashby). Pilots: "if unsure of one cue and I see another, together I'm confident".
 
+## More figures from the reading
+[FIG:fig/d/ve_r_m16_fig4.jpg|The modified runway hold line (Estes et al. Fig. 4)]
+[FIG:fig/d/ve_r_m16_fig5.jpg|Expected vs actual runway detection distances for each marking design (Fig. 5)]
+
 | ✎ Exam tip: Define runway incursion + stats → why paint → 10 design goals → collaborative process (paint contractors!) → 3 markings with reasons → redundancy and "sum > parts" result. Draw the hold line before/after. |
 
 # T17 Representational Display: the London Metro (Underground) Map
@@ -806,6 +841,12 @@ Source: Asaf Degani, "A Tale of Two Maps: Analysis of the London Underground Dia
 
 **Example:** Delhi Metro and Mumbai Metro maps follow Beck's style — straight lines, 45° angles, colour-coded lines, interchange rings, expanded centre.
 
+## More figures from the reading
+[FIG:fig/d/ve_r_v17_p03_1.jpg|Diagrammatic map of the London Underground, circa 1933, with a scaled comparison (Degani Fig. 2)]
+[FIG:fig/d/ve_r_v17_p06_0.jpg|Deformation map: Beck's abstract 1933 map vs the quasi-geographical 1932 map (Fig. 6)]
+[FIG:fig/d/ve_r_v17_p08_0.jpg|The network with the new Victoria Line, circa 1961 (Fig. 8)]
+[FIG:fig/d/ve_r_v17_p09_0.jpg|The current (2012) Tube diagram (Fig. 9)]
+
 | ✎ Exam tip: Representational display (HFED definition) → geographic vs diagrammatic map → Beck's insight → abstraction / integration / configuration with examples (ticks & rings, Aldgate triangle, water flask, deformation, grid) → Victoria Line → 5 formal principles. Draw a mini schematic map. |
 
 # UNIT E — SAFETY, WARNINGS AND ENFORCEMENT
@@ -848,6 +889,9 @@ Proposed: all poison medicines in QUADRANGULAR BLUE GLASS bottles, labelled in c
 - Successful fixes: Hadassah hospital (Jerusalem) + Technion student designed colour-coded labels for potassium and lidocaine (industry said it was too costly). Australia (AIMS): stimulant/relaxant syringe swaps → hospital bought RED syringes only for relaxants → swaps dropped sharply, cost < 10 cents per syringe.
 - Adverse events are SYSTEM problems, not user problems: "changing the user merely changes the actor; the script determines the performance". Change the script (design).
 - Health workers should see themselves as CONSUMERS who can demand better design.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_s18_p04_1.jpg|Handwriting makes drug names look even more alike (Teplitsky, 1992)]
 
 | ✎ Exam tip: KCl/Lasix and lidocaine examples → "see what we expect" → touch as a parallel channel → 1857 bill's 4 human-factors features → patents (spines, puzzle caps) → Bogner: system not user, red syringes, colour-coded labels. Sketch a spiked poison bottle. |
 
@@ -899,6 +943,9 @@ Warning guidelines no longer need to rest on expert opinion — they are backed 
 
 Real-world compliance studies; virtual reality to test risky situations; effects of alcohol, drugs, fatigue, stress and personality ("risk takers"); wider populations (children, elderly, non-native); long-term studies.
 
+## More figures from the reading
+[FIG:fig/d/ve_r_m19_table.jpg|Characteristics of the 25 truck wide-turn warning signs photographed]
+
 | ✎ Exam tip: Define warning + 4 wording elements + signal-word hierarchy → colour (red > orange/yellow) → conspicuity and placement → symbols with ISO/ANSI comprehension criteria → familiarity, hazard perception, false alarms → design an example warning label. |
 
 # T20 Road Safety and Visual Ergonomics: Truck "Wide Turn" Warning Signs
@@ -942,6 +989,9 @@ Source: David M. Aurelio & Todd M. Newman, "Better Warning Signs Can Help Preven
 - Needs further testing. Conclusion: no regulations exist, but owners voluntarily warn the public; better signs can reduce truck–car crashes.
 
 **Example (India):** "Horn OK Please", "Keep Distance" painted on trucks — informal, inconsistent, rarely state the hazard or consequence; a standard "blind spot / wide turn" sign would follow the same principles.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_m19_signs.jpg|Wide-turn signs in use: text only, top view, perspective side view, three-colour side view (Figs. 1–4)]
 
 | ✎ Exam tip: Problem (wide right turn) → no regulation → method (25 photos, 5 experts) → variation table → missing consequence & weak instructions → warning elements → improved sign description + sketch. |
 
@@ -1027,6 +1077,13 @@ Simple, natural dialogue; minimise memory load (recognition, not recall); user c
 
 Link to colour: colour and packaging similarity (white–blue boxes), colour coding of tubes and syringes (Topic 18 red syringes) can either CREATE illusions or DISPEL them.
 
+## More figures from the reading
+[FIG:fig/d/ve_r_v22_p02_0.jpg|Card trick: "focus on your card, it will disappear" — attention hides what changes (Fig. 1)]
+[FIG:fig/d/ve_r_v22_p04_1.jpg|Same drug name, different use — sodium hyaluronate for eye vs joint (Fig. 5)]
+[FIG:fig/d/ve_r_v22_p05_2.jpg|Look-alike drug names: different products that seem alike (Cerebyx, Celebrex, Celexa)]
+[FIG:fig/d/ve_r_v22_p06_0.jpg|Ventilator "Standby" screen missing the instruction to move past the pre-use check (Fig. 10)]
+[FIG:fig/d/ve_r_v22_p06_2.jpg|Visual perception locates the penny in one place, but it is actually somewhere else]
+
 | ✎ Exam tip: Define illusion/"jugglery" in design → designers create unintended magic, users get blamed → good-design heuristics → table of 5–6 tricks with healthcare examples and fixes (esp. white-blue packaging, tall man lettering, zero values) → conclusion. |
 
 # T23 Visual Ergonomics in Election (Voting)
@@ -1067,6 +1124,9 @@ Source: Gable, Chen, Darling, McGlynn, Kazi, Preusse, Yoo & Schaeffer, "Heuristi
 - Voting involves people from ALL walks of life with almost no training → it must be easy and accessible.
 
 **Example (India):** EVM ballot unit shows candidate name + party SYMBOL + photo (helps non-readers), a beep confirms the vote, and VVPAT shows a paper slip for 7 seconds = feedback + receipt; the NOTA button is at the end.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_v23_p03_0.jpg|Voter information site with appointment mechanism after registration (Fig. 2)]
 
 | ✎ Exam tip: Problems (turnout, butterfly ballot, errors) → heuristic method → process recommendations (one-stop, accounts, appointments) → ballot recommendations with principles → Indian EVM/VVPAT as example. |
 
@@ -1113,6 +1173,10 @@ Movement: 1. seating at intervals for rest and orientation; 2. wide corridors; 3
 - A good wayfinding system is designed in advance as a SYSTEM, not "a few signs here and there". "Know thy user." Good design is "equal opportunity" — it helps all ages.
 
 **Example (India):** a government hospital where OPD, labs and wards are spread across blocks — colour-coded floor lines, Hindi/English/regional signs with pictograms, "You are here" maps at every entrance, seating along long corridors (links to the Hospital Navigation Kit project).
+
+## More figures from the reading
+[FIG:fig/d/ve_r_s25_p02_0.jpg|Parking lots are part of the wayfinding system too (Watson Fig. 1)]
+[FIG:fig/d/ve_r_s25_p03_0.jpg|Elevators and directories: wayfinding is more than signs (Figs. 2–3)]
 
 | ✎ Exam tip: Tell Bob's story briefly → define wayfinding → 3 ability groups → guideline table → age-related declines → supports (sensory, cognitive, movement) → "system, know thy user". |
 
@@ -1194,6 +1258,12 @@ Understand users → create a vision → iterative design + usability testing �
 - Results: 62 college students — faster review (77 s vs 119 s) and test (122 vs 151 s), more correct answers (8.1 vs 7.5), 90% preferred new sheet. 41 older adults (58–87) — faster reading (85 vs 119 s), easier to remember/locate/follow, 88% preferred. 39 pharmacy customers — new sheet better on all 9 items.
 - Remaining errors: many still said "bathroom cabinet" for storage; missed alcohol interactions; discounted rashes; answered from habit rather than the sheet → still more work needed (video, internet, self-management support for diabetes etc.).
 
+## More figures from the reading
+[FIG:fig/d/ve_r_v24_p04_1.jpg|Patient assignment and discharge workflow storyboard (Fig. 3)]
+[FIG:fig/d/ve_r_v24_p06_0.jpg|Documentation workflow icon iterations (Fig. 5)]
+[FIG:fig/d/ve_r_v24_p07_1.jpg|Care delivery window — final design (Fig. 7)]
+[FIG:fig/d/ve_r_v24_p14_0.jpg|Volume-reading error by viewing distance: modified vs standard urine bag]
+
 | ✎ Exam tip: Exam tip for Topic 24: Start with "information in hospitals must be visible, legible and organised for stressed users", then give the 4 examples with problem → design change → result. Mention colour + progress indicators (ED board), float + big scale + colour bands (urine bag), checklists (origin, types, benefits, barriers), and instruction-sheet redesign (14 pt, plain English, boxes). |
 
 # T26 Litigation and Human Factors (Forensic Human Factors)
@@ -1225,6 +1295,11 @@ Sources: (A) Kenneth Nemire, "Cognitive Human Factors in Litigation" (Ergonomics
 - Torque: at least 5.00 in-lb rotated Knob 1; 6.00 in-lb rotated the first railing; 8.50 in-lb the second. Four children (17–24 months, 31–33.75 in, 21–28 lb; Danny was 17 months, 29.5 in, 25 lb) hanging on a bar with a torque gauge produced 79–148 above-threshold values in only 1.7–5.7 minutes; peaks 12–18 in-lb. Knobs didn't spring back, so small repeated rotations could add up.
 - Observation: all 6 children showed rail-hanging, climbing, knob-turning; one jumping toddler rotated a rail a lot in 6 seconds; lifting the hinge made rotation even easier.
 - Conclusions: Danny likely could rotate the rails. Any product for children must be TESTED WITH CHILDREN. Uses change with familiarity and context; products may have several users with competing goals: to the child, a crib is "a cage to escape, a knob to twist, a railing to hang on, a net to climb". Simple observation (within 30 seconds!) reveals a lot — sophisticated tools can't replace a broad approach.
+
+## More figures from the reading
+[FIG:fig/d/ve_r_v26_p02_0.jpg|Accident reconstruction diagram of an intersection collision]
+[FIG:fig/d/ve_r_v26_p06_0.jpg|The Playskool Trav'l Lite play yard involved in the case]
+[FIG:fig/d/ve_r_v26_p08_0.jpg|Knob with decal label showing correct lock orientation (Fig. 3)]
 
 | ✎ Exam tip: Define forensic HF → information-processing stages → 4 Nemire cases in a table → crib case: three-factor approach (users, uses, contexts), foreseeable misuse, torque + observation, lessons. |
 
