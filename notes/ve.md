@@ -263,6 +263,8 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 [FIG:fig/ve_009_76.jpg|1932 geographic map of the London Underground — hard to use (Degani Fig. 1)]
 [FIG:fig/ve_010_77.jpg|Wayfinding sign for older users: distinctive, consistent, simple, reassuring (Mishler & Neider Fig. 1)]
 
+- Bob's full story (11 steps, with the ability exceeded and the fix) is in T25 below.
+
 ## Likely exam points
 - Define wayfinding; list the three domains of functioning it draws on (sensory-perceptual, cognitive, movement control).
 - Bob’s story: be able to give 5–6 failures and name the human limitation each exceeded (especially **LL button ambiguity**, **unaligned tiny YAH map**, **glossy glare-prone room plates**, **one-sided lift marking**).
@@ -492,6 +494,23 @@ Reduced revision notes for Visual Ergonomics (OE3D16), following the syllabus to
 - Name the source: **Gable et al., 2016.**
 # T25 Wayfinding for older adults (Watson 2001)
 | ★ In one line: Wayfinding is a whole SYSTEM planned in advance; because sight, memory and movement decline with age, the building must give older people extra support at every decision point. |
+
+
+## Bob's story — step by step (Watson, "Wayfinding")
+Bob, an older man, drives to a new County Courthouse for an appointment. Every step goes wrong because the building asks more than his abilities can give:
+| Step | What went wrong | Ability exceeded | VE fix |
+| 1 Parking entrance | Circled the block twice to find it | Divided attention — seeing while driving | Big, early sign for the parking entrance |
+| 2 Into the garage | Bright sun → dark garage, can't see | Dark adaptation (slower with age) | Transition lighting at the entrance |
+| 3 Parking | Only "More Parking" and "Exit" signs; "hope I remember where I parked" | Spatial memory | Colour/number zones + landmarks for each level |
+| 4 Finding the lift | Guessed 50/50, reached a service lift; public lifts marked only on the far side | Conspicuity | Mark lifts from every direction of approach |
+| 5 Lift buttons | "LL1, LL2, 1–12" — thought LL = lobby (it meant Lower Level) | Ambiguous code + stress cuts thinking | Plain words: "Lobby", "Parking level 1" |
+| 6 Information desk | Staff spoke too fast and softly; he wouldn't ask a third time | Age-related hearing loss | Train staff; give printed directions |
+| 7 You-Are-Here map | Tiny print, far wall, not aligned — turned his head sideways, got dizzy | Acuity + mental rotation | Large map aligned "forward is up", at eye level |
+| 8 Lift bank | Took the wrong bank several times | Identical lift banks not differentiated | Name/colour each lift bank |
+| 9 Tenth floor | "A sea of grey cubicles"; a worker snapped "Does this look like a welcome centre?" | No cue at lift exit | Directory/sign facing the lift doors |
+| 10 Room numbers | Glossy plates unreadable in glare; found 1043A, walked almost the whole floor to 1022B | Glare + illogical numbering | Matte plates, logical numbering, direction arrows |
+| 11 Arrival | Realised he left his papers in the car | Memory under stress | Reassurance and fewer demands on memory |
+- Lesson: wayfinding failures happen WHEREVER the user's abilities (sensory-perceptual, cognitive, movement) are exceeded → design the SYSTEM in advance, not "a few signs".
 
 ## Key terms in simple words
 | Term | Simple meaning |
